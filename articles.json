@@ -1,12 +1,12 @@
 {
-  "updated": "7 Dec 2026 15:02 KST",
-  "count": 98,
+  "updated": "8 Dec 2026 18:43 KST",
+  "count": 97,
   "articles": [
     {
       "title": "Ethiopia",
       "desc": "",
       "url": "https://www.cnn.com/specials/africa/ethiopia?utm_source=section",
-      "time": "2026-12-07T15:02:59.331333+09:00",
+      "time": "2026-12-08T18:43:11.124267+09:00",
       "timeAgo": "0m ago",
       "topic": "Society",
       "country": "Ethiopia",
@@ -20,7 +20,7 @@
       "title": "Nigeria",
       "desc": "",
       "url": "https://www.cnn.com/specials/africa/nigeria?utm_source=section",
-      "time": "2026-12-07T15:02:59.331333+09:00",
+      "time": "2026-12-08T18:43:11.124267+09:00",
       "timeAgo": "0m ago",
       "topic": "Society",
       "country": "Nigeria",
@@ -31,43 +31,825 @@
       "badge": "b-cnn"
     },
     {
-      "title": "Africa: AU Commission Chair Welcomes Progress in Ethiopia's National Dialogue",
-      "desc": "[Horn Diplomat] Addis Ababa -- African Union Commission Chairperson Mahmoud Ali Youssouf welcomed steps to implement recommendations from Ethiopia's National Di…",
-      "url": "https://allafrica.com/stories/202612070113.html",
-      "time": "2026-12-07T14:35:47+09:00",
-      "timeAgo": "27m ago",
+      "title": "Africa: Pres Mahama Urges African Leaders to Implement AU Levy On Imports",
+      "desc": "[Ghanaian Times] PRESIDENT John Dramani Mahama has called on African leaders to implement the African Union (AU) 0.2 per cent levy on imports from outside the c…",
+      "url": "https://allafrica.com/stories/202612080201.html",
+      "time": "2026-12-08T18:29:01+09:00",
+      "timeAgo": "14m ago",
       "topic": "Politics",
-      "country": "Ethiopia",
+      "country": "Ghana",
       "keywords": [
-        "commission",
-        "chair",
-        "welcomes"
+        "pres",
+        "mahama",
+        "urges"
       ],
       "src": "AllAfrica",
       "badge": "b-aa"
     },
     {
-      "title": "Africa: 'We're Short of Scale' - UN Food Agency Seeks Nearly $3 Billion to Help 80 Million People Produce Their Own Food",
-      "desc": "[UN News] Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen's Taiz, says the support her family has received means they now \"produce more foo…",
-      "url": "https://allafrica.com/stories/202612070093.html",
-      "time": "2026-12-07T14:22:34+09:00",
-      "timeAgo": "40m ago",
-      "topic": "Humanitarian",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "desc": "The court found the Kenyan government in breach of public participation and data protection rules.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+      "time": "2026-12-08T18:21:13+09:00",
+      "timeAgo": "21m ago",
+      "topic": "Politics",
+      "country": "Kenya",
+      "keywords": [
+        "kenya",
+        "court",
+        "declares"
+      ],
+      "src": "BBC",
+      "badge": "b-bbc"
+    },
+    {
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "desc": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "time": "2026-12-08T18:05:02+09:00",
+      "timeAgo": "38m ago",
+      "topic": "Sport",
+      "country": "Ethiopia",
+      "keywords": [
+        "ethiopian",
+        "athlete",
+        "frehiwot"
+      ],
+      "src": "BBC",
+      "badge": "b-bbc"
+    },
+    {
+      "title": "Attacks kill dozens, displace thousands in Nigeria's Plateau state",
+      "desc": "Houses have been reduced to rubble and communities abandoned, the bustle of village life giving way to eerie silence and security checkpoints after a series of …",
+      "url": "http://www.africanews.com/2026/12/08/attacks-kill-dozens-displace-thousands-in-nigerias-plateau-state/",
+      "time": "2026-12-08T17:40:32+09:00",
+      "timeAgo": "1h ago",
+      "topic": "Conflict",
+      "country": "Nigeria",
+      "keywords": [
+        "attacks",
+        "kill",
+        "dozens"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "The Gambia shows why Africa must change more than its presidents",
+      "desc": "Barrow’s re-election exposes the dangers of democratic transitions that leave authoritarian power structures intact.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
+      "time": "2026-12-08T17:37:24+09:00",
+      "timeAgo": "1h ago",
+      "topic": "Politics",
       "country": "Regional",
       "keywords": [
-        "short",
-        "scale",
-        "food"
+        "gambia",
+        "shows",
+        "must"
+      ],
+      "src": "Al Jazeera",
+      "badge": "b-aj"
+    },
+    {
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "desc": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+      "time": "2026-12-08T17:09:19+09:00",
+      "timeAgo": "1h ago",
+      "topic": "Politics",
+      "country": "Zimbabwe",
+      "keywords": [
+        "zimbabwe",
+        "brings",
+        "home"
+      ],
+      "src": "BBC",
+      "badge": "b-bbc"
+    },
+    {
+      "title": "Africa: All of Africa Today - December 8, 2026",
+      "desc": "[allAfrica]",
+      "url": "https://allafrica.com/stories/202612080122.html",
+      "time": "2026-12-08T16:04:15+09:00",
+      "timeAgo": "2h ago",
+      "topic": "Society",
+      "country": "Regional",
+      "keywords": [
+        "today",
+        "december"
       ],
       "src": "AllAfrica",
       "badge": "b-aa"
+    },
+    {
+      "title": "UN71019344 Rwanda - European Interest",
+      "desc": "UN71019344 Rwanda&nbsp;&nbsp;European Interest",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTZ1dHBGTVVjcGY0LXVvU095bHFhTWRhRlh1ZnJhYmxaR05fMDRHSy0xYWhtSWlvckdXV1lLX3VqcXZQSExKWDR3dFVkOHNxUTZVVVE3dlhSWUE1X0R4YV8zR010VDhQYzBSQ1NDY0I0NGNKZ2pVTnp4Vnd6QXJCbGhBSDNEU20wdXJMT2ZoV0NjU2NpenhlZWJtZ1o4aGtLbmRyLVQyRm1Rdw?oc=5",
+      "time": "2026-12-08T15:26:00+09:00",
+      "timeAgo": "3h ago",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "rwanda",
+        "european",
+        "interest"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "Turkey-Africa summit delayed amid Libya’s political divisions",
+      "desc": "A high-profile Turkey-Africa summit in Libya this week has been postponed indefinitely after days of uncertainty, an African Union official told AFP on Monday.",
+      "url": "http://www.africanews.com/2026/12/08/turkey-africa-summit-delayed-amid-libyas-political-divisions/",
+      "time": "2026-12-08T14:54:52+09:00",
+      "timeAgo": "3h ago",
+      "topic": "Society",
+      "country": "Regional",
+      "keywords": [
+        "turkey",
+        "summit",
+        "delayed"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Africa: Only One-Third of Africa's Amr Action Plans Are Costed, Budgeted, Monitored - Africa CDC",
+      "desc": "[Premium Times] He noted that almost every African Union (AU) member state had developed a national action plan on AMR since the adoption of the African Common …",
+      "url": "https://allafrica.com/stories/202612080098.html",
+      "time": "2026-12-08T14:47:21+09:00",
+      "timeAgo": "3h ago",
+      "topic": "Society",
+      "country": "Regional",
+      "keywords": [
+        "only",
+        "third",
+        "action"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Africa: International Humanitarian Law Under Serious Attack Worldwide - Guterres",
+      "desc": "[UN News] The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious at…",
+      "url": "https://allafrica.com/stories/202612080013.html",
+      "time": "2026-12-08T14:00:42+09:00",
+      "timeAgo": "4h ago",
+      "topic": "Conflict",
+      "country": "Regional",
+      "keywords": [
+        "international",
+        "humanitarian",
+        "under"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Africa: DR Congo and Sudan Wars - What's Blocking Peace and What Might Make Progress Possible",
+      "desc": "[The Conversation Africa] Two wars in sub-Saharan Africa are killing, displacing and impoverishing tens of millions of people.",
+      "url": "https://allafrica.com/stories/202612080012.html",
+      "time": "2026-12-08T13:59:47+09:00",
+      "timeAgo": "4h ago",
+      "topic": "Conflict",
+      "country": "DRC",
+      "keywords": [
+        "congo",
+        "sudan",
+        "wars"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Africa: Disillusioned but Democratic: the Promise and Experience of Democracy in Africa",
+      "desc": "[Afrobarometer] Lack of trust in institutions - not of commitment to democracy - is the defining factor.",
+      "url": "https://allafrica.com/stories/202612080007.html",
+      "time": "2026-12-08T13:56:59+09:00",
+      "timeAgo": "4h ago",
+      "topic": "Society",
+      "country": "Regional",
+      "keywords": [
+        "disillusioned",
+        "democratic",
+        "promise"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
+      "desc": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
+      "time": "2026-12-08T11:51:57+09:00",
+      "timeAgo": "6h ago",
+      "topic": "Society",
+      "country": "Nigeria",
+      "keywords": [
+        "nigeria",
+        "opposition",
+        "unite"
+      ],
+      "src": "BBC",
+      "badge": "b-bbc"
+    },
+    {
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "desc": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "time": "2026-12-08T11:14:29+09:00",
+      "timeAgo": "7h ago",
+      "topic": "Politics",
+      "country": "Somalia",
+      "keywords": [
+        "reports",
+        "killed",
+        "southern"
+      ],
+      "src": "Al Jazeera",
+      "badge": "b-aj"
+    },
+    {
+      "title": "The Nigerian girls filming their way back to school",
+      "desc": "Teenage filmmakers in northern Nigeria challenge child marriage and advocate for education of girls.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss",
+      "time": "2026-12-08T10:52:11+09:00",
+      "timeAgo": "7h ago",
+      "topic": "Society",
+      "country": "Nigeria",
+      "keywords": [
+        "nigerian",
+        "girls",
+        "filming"
+      ],
+      "src": "Al Jazeera",
+      "badge": "b-aj"
+    },
+    {
+      "title": "Imigongo art: 4 colours, one craft from Rwanda's east - DNE Africa",
+      "desc": "Imigongo art: 4 colours, one craft from Rwanda's east&nbsp;&nbsp;DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPelN4YmxqU0tBMXN4bXJFVEVUUFRZTUpXX1NVcndCUTY3T3pSUUJhdFRSSWNDY2xud2pwWm5mZVo2bG0tYnBaMW1USi1HWW9GbUZnQ3JudGpLRXByLXNOUDVCMnc?oc=5",
+      "time": "2026-12-08T07:06:00+09:00",
+      "timeAgo": "11h ago",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "imigongo",
+        "colours",
+        "craft"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "Kuva ku bakinnyi batandatu kugera kuri 300: Urugendo rw’imyaka 10 rwa Sensitive PMC Golf League - IGIHE",
+      "desc": "Kuva ku bakinnyi batandatu kugera kuri 300: Urugendo rw’imyaka 10 rwa Sensitive PMC Golf League&nbsp;&nbsp;IGIHE",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOelBraVRzWXl5LUJHV3ppMzBtN3FLRjh2Q2dYSXJ6VDZwOW9CVnhzVkRzSnRVbzFOU3VBdERTdDNOanVKQWdHdFNwRWhBT0R4ajJuaUY0Z05xOWV0b0tncWpVc2k0aHdaQTU2VlZaX3dnaHZNZGhWbGFLRExnQ1lxWXU0bFhzM2tkeGxGcFAyQ1FySkN3M0w0VDhRNlpXa28tOTlVaWcyXzFLOVhqQmVicE44VGlncjg2eXlfTE80Y1VybHFBY2c?oc=5",
+      "time": "2026-12-08T04:50:34+09:00",
+      "timeAgo": "13h ago",
+      "topic": "Sport",
+      "country": "Regional",
+      "keywords": [
+        "kuva",
+        "bakinnyi",
+        "batandatu"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "DRC Army Accuses Rwanda, Kabila of Plotting Attack on Burundi - ChimpReports",
+      "desc": "DRC Army Accuses Rwanda, Kabila of Plotting Attack on Burundi&nbsp;&nbsp;ChimpReports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGRDMVFnWnpSOURoUWtqcUhXOWtZSWUtbUhBa1JGWnJPWEZiaUdpMjdDWHNKQ21IeXJNOV9Mc29tR192OFgzVVhGVFNtUTBjdFJGWE9VNFhyeGhEc1RQV2IxMkdsbjd3dUFCdHRyQW15eXozSC1mWGtJQXMzNzZFbDdvMm5BeDhUSTJEVVo5UQ?oc=5",
+      "time": "2026-12-08T04:10:48+09:00",
+      "timeAgo": "14h ago",
+      "topic": "Conflict",
+      "country": "DRC",
+      "keywords": [
+        "army",
+        "accuses",
+        "rwanda"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "Africanews Today: Bolloré faces corruption allegations, Barrow secures third term in The Gambia",
+      "desc": "The programme also highlights key upcoming events across the continent.",
+      "url": "http://www.africanews.com/2026/12/07/africanews-today-bollore-faces-corruption-allegations-barrow-secures-third-term-in-the-gam/",
+      "time": "2026-12-08T03:33:24+09:00",
+      "timeAgo": "15h ago",
+      "topic": "Society",
+      "country": "Regional",
+      "keywords": [
+        "africanews",
+        "today",
+        "bollor"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC - Al Jazeera",
+      "desc": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC&nbsp;&nbsp;Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlMxYmtLUXNoSHhaRXhjWTNoWmczdVFlQ1IzRjk0eTZRWW5mcWZxRmsyX2hIUnlvZVZHMjk1SjR4WmZPSlloSTBpb2l3SmZRQlZ2OFBEZFJsclJMMlFGa1AycmNudGR3QzBXZUoyN0pqc0xLU1lHQmlhV0tJN2RuQ3NqdDZCUTl6dTd6UEtXOXlDMmh3X0pOUkcteHR5ZXpJNDduUmxKVV8wVjVtdFdsUmM1RDEyaEptRHFQSHJibE3SAcYBQVVfeXFMUEdMZXJyQkpENDl1bS14QUdiMWVDdkNWZEZKU2lzUFFBTk5ybHQxYTBtV1p3cXZzd0pMTnJaRlJ3RU5BZlphOWJ1MjNWd2NwVHljYjVmWVNHcTRmSTRQY3BjVUdXMjRjR3lKcEpGM0F3aDJVY09xb21aeFhaSVh0MlJHaDZlZ3FOYjVCWU11SjFWa1pzNlJYbXY2MWZ5Wk1TY29UOWRUV0ZGTjVQQVdHamF0MTEtX0NabUNieVRnRGo0SmEybE9B?oc=5",
+      "time": "2026-12-08T02:50:31+09:00",
+      "timeAgo": "15h ago",
+      "topic": "Politics",
+      "country": "DRC",
+      "keywords": [
+        "rwanda",
+        "foreign",
+        "minister"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "DR Congo's Pygmy communities see ancestral forest traditions transformed by war and Ebola",
+      "desc": "Hunting, gathering and eating from the forest may no longer be possible in the same way. Yet these practices remain central to how many community members unders…",
+      "url": "http://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-ancestral-forest-traditions-transformed-by-war-and-ebola/",
+      "time": "2026-12-08T02:34:25+09:00",
+      "timeAgo": "16h ago",
+      "topic": "Environment",
+      "country": "DRC",
+      "keywords": [
+        "congo",
+        "pygmy",
+        "communities"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Former South African football star found murdered in Johannesburg",
+      "desc": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+      "time": "2026-12-08T02:16:57+09:00",
+      "timeAgo": "16h ago",
+      "topic": "Sport",
+      "country": "South Africa",
+      "keywords": [
+        "former",
+        "south",
+        "football"
+      ],
+      "src": "BBC",
+      "badge": "b-bbc"
+    },
+    {
+      "title": "Africa: Africa's Cotton Waste Could Soon Find a Second Life in Construction and Manufacturing",
+      "desc": "[Bird Story Agency] African researchers and manufacturers are exploring how discarded cotton fibres could become raw materials for construction, polymer composi…",
+      "url": "https://allafrica.com/stories/202612070469.html",
+      "time": "2026-12-08T00:57:58+09:00",
+      "timeAgo": "17h ago",
+      "topic": "Society",
+      "country": "Regional",
+      "keywords": [
+        "cotton",
+        "waste",
+        "could"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Nigeria declares Ebola-free status after 42 days with no new infections",
+      "desc": "Nigeria has officially declared itself Ebola-free. The announcement comes after 42 days without a single new case, bringing relief to Africa's most populous nat…",
+      "url": "http://www.africanews.com/2026/12/07/nigeria-declares-ebola-free-status-after-42-days-with-no-new-infections/",
+      "time": "2026-12-07T23:55:04+09:00",
+      "timeAgo": "18h ago",
+      "topic": "Humanitarian",
+      "country": "Nigeria",
+      "keywords": [
+        "nigeria",
+        "declares",
+        "ebola"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Rwanda, Again: Five EU Member States revisit a controversial migration model - Geneva International Centre for Justice (GICJ)",
+      "desc": "Rwanda, Again: Five EU Member States revisit a controversial migration model&nbsp;&nbsp;Geneva International Centre for Justice (GICJ)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWEVSNkNyUlhMN2U0TVNOSng4NWFQampNaTJqSndiaXZCbEZ6VmdpUWJKT0MycDdTQjZIeHBRVklqSENYWllabzVyeVpsYUFiS1JvRWtiYnMxaVhjXzFJLUxqTWhwbG4xM21nWlkzRmdiYlhzMGlUbl9aRWxFMnlhNUVSYVFzcnc2OE5OeFYteDdTcWR2LVoyaGVHYWtibF9sNGlXODRkLU9naTVULTBkRWJqMzJQNm1HQy1UX0t2alJyX0FHQTNNWk8yQ2ZWSWt2UEt0Skxoc2g?oc=5",
+      "time": "2026-12-07T23:27:58+09:00",
+      "timeAgo": "19h ago",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "rwanda",
+        "again",
+        "five"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "Death toll unclear as fighting flares again in Somalia's Baidoa",
+      "desc": "Fighting flared again in the Somali city of Baidoa on Sunday between federal forces and fighters loyal to the former president of South West State.  Some report…",
+      "url": "http://www.africanews.com/2026/12/07/somalia-death-toll-unclear-as-fighting-flares-again-in-baidoa/",
+      "time": "2026-12-07T23:25:52+09:00",
+      "timeAgo": "19h ago",
+      "topic": "Politics",
+      "country": "Somalia",
+      "keywords": [
+        "death",
+        "toll",
+        "unclear"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Nigeria's Tinubu orders probe after gunmen killed at least 80",
+      "desc": "Nigerian President Bola Tinubu has ordered an investigation into attacks last week that killed at least 80 people, the latest in a long-running cycle of communa…",
+      "url": "http://www.africanews.com/2026/12/07/nigerias-tinubu-orders-probe-after-gunmen-killed-at-least-80/",
+      "time": "2026-12-07T23:17:43+09:00",
+      "timeAgo": "19h ago",
+      "topic": "Politics",
+      "country": "Nigeria",
+      "keywords": [
+        "nigeria",
+        "tinubu",
+        "orders"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Learning to climb for safer tree seed collection in Rwanda - Forests News, Center for International Forestry Research",
+      "desc": "Learning to climb for safer tree seed collection in Rwanda&nbsp;&nbsp;Forests News, Center for International Forestry Research",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ESHp2ODdYUWRFTm5EYlZhVk1scGhvRG1PM1ZNX0s5eWZaczNxb3VNZFBhaWtRMTJEYmRjc2p6dy1VR1lMY2hvUUF4ZmpWNV9Zb2xZamdtLXlTQ25GYzczb3ZpX3VCRy15b2FYUzlNVC1zYTB2UGxz?oc=5",
+      "time": "2026-12-07T23:15:14+09:00",
+      "timeAgo": "19h ago",
+      "topic": "Environment",
+      "country": "Rwanda",
+      "keywords": [
+        "learning",
+        "climb",
+        "safer"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "Pix of the Day, 7th December 2026: Gambia's Barrow wins third presidential term",
+      "desc": "Gambia’s President Adama Barrow secured a third term on Sunday in the West African country’s election, despite voter concerns over stalled democratic reforms an…",
+      "url": "http://www.africanews.com/2026/12/07/pix-of-the-day-7th-december-2026-gambias-barrow-wins-third-presidential-term/",
+      "time": "2026-12-07T22:38:47+09:00",
+      "timeAgo": "20h ago",
+      "topic": "Politics",
+      "country": "Regional",
+      "keywords": [
+        "december",
+        "gambia",
+        "barrow"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "UAE accused of training Colombian mercenaries and RSF to fight in Sudan: HRW",
+      "desc": "Human Rights Watch says it has uncovered evidence that UAE authorities trained Colombian mercenaries and Rapid Support Forces fighters and allegedly guided thei…",
+      "url": "http://www.africanews.com/2026/12/07/uae-accused-of-training-colombian-mercenaries-and-rsf-to-fight-in-sudan-hrw/",
+      "time": "2026-12-07T22:25:35+09:00",
+      "timeAgo": "20h ago",
+      "topic": "Conflict",
+      "country": "Sudan",
+      "keywords": [
+        "accused",
+        "training",
+        "colombian"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Africa: Africa's Food Security Now Hinges On Troubled Sea Lanes",
+      "desc": "[ISS] As freight and fertiliser costs climb, governments that link port, energy and farm policy could turn disruption into advantage.",
+      "url": "https://allafrica.com/stories/202612070283.html",
+      "time": "2026-12-07T21:28:13+09:00",
+      "timeAgo": "21h ago",
+      "topic": "Politics",
+      "country": "Regional",
+      "keywords": [
+        "food",
+        "security",
+        "hinges"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "South Africa’s Transnet begins restoring port operations after cyberattack",
+      "desc": "The cyber incident was detected on Friday, December 4, after malicious software was found in one of the systems used to manage container operations. Transnet su…",
+      "url": "http://www.africanews.com/2026/12/07/south-africas-transnet-begins-restoring-port-operations-after-cyberattack/",
+      "time": "2026-12-07T20:57:44+09:00",
+      "timeAgo": "21h ago",
+      "topic": "Conflict",
+      "country": "South Africa",
+      "keywords": [
+        "south",
+        "transnet",
+        "begins"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Africa: President Ramaphosa Calls for the Return of Stolen African Artefacts and Human Remains",
+      "desc": "[SAnews.gov.za] President Cyril Ramaphosa has called on private museums, businesses, universities, and private collectors to return artefacts and human remains …",
+      "url": "https://allafrica.com/stories/202612070256.html",
+      "time": "2026-12-07T20:38:58+09:00",
+      "timeAgo": "22h ago",
+      "topic": "Politics",
+      "country": "Regional",
+      "keywords": [
+        "president",
+        "ramaphosa",
+        "calls"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Africa: Africa Must Turn Forest Restoration Promises Into Action, Experts Say",
+      "desc": "[allAfrica] Africa pledged to restore tens of millions of hectares, but the real test is whether restoration puts dependable income and secure rights in the han…",
+      "url": "https://allafrica.com/stories/202612070254.html",
+      "time": "2026-12-07T20:38:22+09:00",
+      "timeAgo": "22h ago",
+      "topic": "Environment",
+      "country": "Regional",
+      "keywords": [
+        "must",
+        "turn",
+        "forest"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Ukutavuga rumwe kw'abayobozi ba Amerika ku bibazo by'u Rwanda na RDC - IGIHE",
+      "desc": "Ukutavuga rumwe kw'abayobozi ba Amerika ku bibazo by'u Rwanda na RDC&nbsp;&nbsp;IGIHE",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV2JtdVZJU1pmRDQtcWhseWVCZlpzNTVDNDdsWkU3RWQ4ZXFZWWlYLVJ1bWViRkM1NFJ2UmRVS1YyS2ROa2xBUG5JZVhDM0szU1NaVHpURmRfOUs5cDVaSnhOc255SHRQZzNRTUtIRWpTTnBiWXoteWQ0ZUxmbEpCSDdkRTN4NmI0cHBZcVZnWWMwQkpMczlJREdSdng1WmFhY3c?oc=5",
+      "time": "2026-12-07T20:19:04+09:00",
+      "timeAgo": "22h ago",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "ukutavuga",
+        "rumwe",
+        "abayobozi"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "Mali, Senegal to face off in U-17 World Cup quarter-finals",
+      "desc": "Mali and Senegal will face off in the quarter-finals of the U-17 World Cup on Monday, in a match that promises to be a closely fought affair.",
+      "url": "http://www.africanews.com/2026/12/07/mali-senegal-to-face-off-in-u-17-world-cup-quarter-finals/",
+      "time": "2026-12-07T19:59:17+09:00",
+      "timeAgo": "22h ago",
+      "topic": "Sport",
+      "country": "Mali",
+      "keywords": [
+        "mali",
+        "senegal",
+        "face"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Africa: COP31 Climate Summit Drove Forward the Electric Era and Delivery of Climate Pledges. but Much More Is Needed",
+      "desc": "[Capital FM] Let's start with the good news: in the world's climate fight, this year's UN Climate Conference - COP31 - mounted a strong fight-back in some key a…",
+      "url": "https://allafrica.com/stories/202612070239.html",
+      "time": "2026-12-07T19:31:44+09:00",
+      "timeAgo": "23h ago",
+      "topic": "Environment",
+      "country": "Regional",
+      "keywords": [
+        "climate",
+        "summit",
+        "drove"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Senegal beat Morocco to defend record ninth beach soccer AFCON crown",
+      "desc": "Senegal cemented their status as Africa’s beach soccer powerhouse on Sunday, beating Morocco 7–5 to win a record-extending ninth Africa Cup of Nations title.",
+      "url": "http://www.africanews.com/2026/12/07/senegal-beat-morocco-to-defend-record-ninth-beach-soccer-afcon-crown/",
+      "time": "2026-12-07T19:23:56+09:00",
+      "timeAgo": "23h ago",
+      "topic": "Sport",
+      "country": "Morocco",
+      "keywords": [
+        "senegal",
+        "beat",
+        "morocco"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Senegal repatriates 28 migrants to Dakar after pirogue tragedy",
+      "desc": "Twenty-eight migrants were repatriated to Dakar from Dakhla in Western Sahara as part of an operation to return 3,100 Senegalese nationals following a migrant b…",
+      "url": "http://www.africanews.com/2026/12/06/senegal-repatriates-28-migrants-to-dakar-after-pirogue-tragedy/",
+      "time": "2026-12-07T18:46:26+09:00",
+      "timeAgo": "23h ago",
+      "topic": "Society",
+      "country": "Senegal",
+      "keywords": [
+        "senegal",
+        "repatriates",
+        "migrants"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Africa: Humanitarians Seek $37 Billion for Aid Operations in 2027",
+      "desc": "[UN News] The United Nations and partners launched a $37 billion appeal on Monday to deliver humanitarian assistance to 148 million people across 41 countries n…",
+      "url": "https://allafrica.com/stories/202612070221.html",
+      "time": "2026-12-07T18:34:37+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Humanitarian",
+      "country": "Regional",
+      "keywords": [
+        "humanitarians",
+        "seek",
+        "billion"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Africa: African Populations Left Out of Precision Treatments for Parkinson's Disease",
+      "desc": "[IPS] Nairobi -- African populations are at a high risk of exclusion from new treatments for one of the world's worst nerve conditions, Parkinson's disease, tha…",
+      "url": "https://allafrica.com/stories/202612070220.html",
+      "time": "2026-12-07T18:34:36+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Society",
+      "country": "Kenya",
+      "keywords": [
+        "populations",
+        "left",
+        "precision"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Fighting in Somalia's Baidoa as state forces, ex-leader's loyalists clash",
+      "desc": "The clashes are the latest escalation in a dispute over control of South West State. Somalia’s federal government rejected the disputed reelection of regional P…",
+      "url": "http://www.africanews.com/2026/12/06/fighting-in-somalias-baidoa-as-state-forces-ex-leaders-loyalists-clash/",
+      "time": "2026-12-07T18:13:47+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Politics",
+      "country": "Somalia",
+      "keywords": [
+        "fighting",
+        "somalia",
+        "baidoa"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Senegal president vows 'solutions' to migration after latest tragedy",
+      "desc": "Senegalese President Bassirou Diomaye Faye visited families in Bargny, a suburb near Dakar, after a migrant pirogue tragedy that left people missing and presume…",
+      "url": "http://www.africanews.com/2026/12/06/senegal-president-vows-solutions-to-migration-after-latest-tragedy/",
+      "time": "2026-12-07T18:08:10+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Politics",
+      "country": "Senegal",
+      "keywords": [
+        "senegal",
+        "president",
+        "vows"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Morocco's Zamane festival celebrates Ahidous song, an Amazigh heritage",
+      "desc": "For its fifth edition, the M'Hamid El Ghizlane festival brings together more than 150 musicians performing Ahidous, an Amazigh tradition passed down orally.",
+      "url": "http://www.africanews.com/2026/12/06/moroccos-zamane-festival-celebrates-ahidous-song-an-amazigh-heritage/",
+      "time": "2026-12-07T17:53:11+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Sport",
+      "country": "Morocco",
+      "keywords": [
+        "morocco",
+        "zamane",
+        "festival"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Africa: Museveni Urges UPDF Trainees to Champion Africa's Five Historical Missions",
+      "desc": "[Nile Post] President Yoweri Kaguta Museveni has challenged 1,062 Uganda People's Defence Forces (UPDF) trainees and instructors at the Mechanised Warfare Colle…",
+      "url": "https://allafrica.com/stories/202612070210.html",
+      "time": "2026-12-07T17:26:42+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Politics",
+      "country": "Uganda",
+      "keywords": [
+        "museveni",
+        "urges",
+        "updf"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "desc": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "time": "2026-12-07T16:11:13+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Politics",
+      "country": "Senegal",
+      "keywords": [
+        "senegal",
+        "protesters",
+        "demand"
+      ],
+      "src": "BBC",
+      "badge": "b-bbc"
+    },
+    {
+      "title": "Africa: All of Africa Today - December 7, 2026",
+      "desc": "[allAfrica]",
+      "url": "https://allafrica.com/stories/202612070189.html",
+      "time": "2026-12-07T15:51:15+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Society",
+      "country": "Regional",
+      "keywords": [
+        "today",
+        "december"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Africa: UN and Partners Launch $37 Billion Aid Appeal for 2027, Imploring the World to 'Choose Solidarity'",
+      "desc": "[OCHA] (Geneva, 7 December 2026): The United Nations and its partners today launched a US$37 billion appeal to reach 148 million people with life-saving aid acr…",
+      "url": "https://allafrica.com/stories/202612070188.html",
+      "time": "2026-12-07T15:48:59+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Humanitarian",
+      "country": "Regional",
+      "keywords": [
+        "partners",
+        "launch",
+        "billion"
+      ],
+      "src": "AllAfrica",
+      "badge": "b-aa"
+    },
+    {
+      "title": "Nine members of popular Tanzania gospel band killed in deadly road crash",
+      "desc": "The gospel band is known for its energetic performances and a distinctive sound blending contemporary gospel with African musical styles.",
+      "url": "https://www.bbc.co.uk/news/articles/cme87jz06jyeo?at_medium=RSS&at_campaign=rss",
+      "time": "2026-12-07T15:43:49+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Conflict",
+      "country": "Tanzania",
+      "keywords": [
+        "nine",
+        "members",
+        "popular"
+      ],
+      "src": "BBC",
+      "badge": "b-bbc"
+    },
+    {
+      "title": "Guhabwa ibyangombwa no kubona akazi: Uko abimukira bazaturuka i Burayi bazabaho mu Rwanda - IGIHE",
+      "desc": "Guhabwa ibyangombwa no kubona akazi: Uko abimukira bazaturuka i Burayi bazabaho mu Rwanda&nbsp;&nbsp;IGIHE",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGN5NGt5QVpTdnpRbWhRUmNxVktPY1BvbUUwODB3UDFHR21BQWEyeWRJYlI2THRLbHlKODBGbVFhcEFFM2R4QUxpelZXRjBrYW8zOF9Va0JBYlhVeWF1Ynk2S1RNTUVFNFBPQkV3dW93dEpoSW0yT1hZR0FtZXhzWFFycWhFWk5FSlhJcEdIQUNaVG1BbmxvOFNZLXpRUjNDVURVY1dSdHVsUklkbVVGMFFxSXFkYUdibE5ReTdQMA?oc=5",
+      "time": "2026-12-07T15:08:24+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "guhabwa",
+        "ibyangombwa",
+        "kubona"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
     },
     {
       "title": "Africa: How Digital Infrastructure Is Holding Back Africa's Cross-Border Trade",
       "desc": "[New Times] African countries need to connect their national payment and digital identity systems and align regulations to make cross-border trade faster and ch…",
       "url": "https://allafrica.com/stories/202612070091.html",
       "time": "2026-12-07T14:21:41+09:00",
-      "timeAgo": "41m ago",
+      "timeAgo": "1d ago",
       "topic": "Economy",
       "country": "Regional",
       "keywords": [
@@ -83,7 +865,7 @@
       "desc": "[The Conversation Africa] The COP31 yearly global climate summit in November 2026 in Antalya, T&#xFC;rkiye, ended without any agreement. The breakdown meant tha…",
       "url": "https://allafrica.com/stories/202612070081.html",
       "time": "2026-12-07T14:14:05+09:00",
-      "timeAgo": "48m ago",
+      "timeAgo": "1d ago",
       "topic": "Economy",
       "country": "Ethiopia",
       "keywords": [
@@ -95,203 +877,27 @@
       "badge": "b-aa"
     },
     {
-      "title": "Africa: Ebola's Return Shows the Cost of Africa's Broken Promise to Fund Health",
-      "desc": "[The Conversation Africa] The Democratic Republic of the Congo's (DRC) 17th and largest Ebola outbreak is a test of the promise African governments made a quart…",
-      "url": "https://allafrica.com/stories/202612070080.html",
-      "time": "2026-12-07T14:14:04+09:00",
-      "timeAgo": "48m ago",
-      "topic": "Politics",
-      "country": "DRC",
-      "keywords": [
-        "ebola",
-        "return",
-        "shows"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "Africa: On the Frontlines of Climate Change",
-      "desc": "[Afrobarometer] Citizens of six African small island developing states call for climate-resilient infrastructure, climate aid",
-      "url": "https://allafrica.com/stories/202612070073.html",
-      "time": "2026-12-07T14:09:51+09:00",
-      "timeAgo": "53m ago",
-      "topic": "Environment",
-      "country": "Regional",
-      "keywords": [
-        "frontlines",
-        "climate",
-        "change"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "Eight members of popular Tanzania gospel band killed in deadly road crash",
-      "desc": "The gospel band is known for its energetic performances and a distinctive sound blending contemporary gospel with African musical styles.",
-      "url": "https://www.bbc.co.uk/news/articles/cme87jz06jyeo?at_medium=RSS&at_campaign=rss",
-      "time": "2026-12-07T14:00:10+09:00",
-      "timeAgo": "1h ago",
-      "topic": "Conflict",
-      "country": "Tanzania",
-      "keywords": [
-        "eight",
-        "members",
-        "popular"
-      ],
-      "src": "BBC",
-      "badge": "b-bbc"
-    },
-    {
-      "title": "Africa: Nigeria Targets Egypt's Model to Expand Gas Commercialisation, Boost Supply",
-      "desc": "[Leadership] Nigeria is considering adopting Egypt's model for domestic gas distribution to further accelerate the country's gas commercialisation process.",
-      "url": "https://allafrica.com/stories/202612070052.html",
-      "time": "2026-12-07T13:13:32+09:00",
-      "timeAgo": "1h ago",
-      "topic": "Politics",
-      "country": "Nigeria",
-      "keywords": [
-        "nigeria",
-        "targets",
-        "egypt"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "Africa: Team Nigeria Returns After Second-Place Para Powerlifting Finish",
-      "desc": "[Leadership] Nigeria's para powerlifting team has returned home after placing second overall at the 2026 World Para Powerlifting Championships in Manama, Bahrai…",
-      "url": "https://allafrica.com/stories/202612070050.html",
-      "time": "2026-12-07T13:13:31+09:00",
-      "timeAgo": "1h ago",
-      "topic": "Politics",
-      "country": "Nigeria",
-      "keywords": [
-        "team",
-        "nigeria",
-        "returns"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "Africa: Nigeria Targets Podium Finish At Inaugural Youth Hockey5s World Cup",
-      "desc": "[Leadership] Nigeria's youth hockey teams have left for Cairo, Egypt, for the first FIH Youth Hockey5s World Cup, with the Nigeria Hockey Federation (NHF) setti…",
-      "url": "https://allafrica.com/stories/202612070038.html",
-      "time": "2026-12-07T13:13:23+09:00",
-      "timeAgo": "1h ago",
-      "topic": "Politics",
-      "country": "Nigeria",
-      "keywords": [
-        "nigeria",
-        "targets",
-        "podium"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "Africa: Nigeria Camp 18 Players in Benin Ahead of 2027 U-19 Women's T20 World Cup",
-      "desc": "[Leadership] Nigeria's U-19 women's cricket team has begun a training camp in Benin City with 18 players as it prepares for the 2027 ICC U-19 Women's T20 World …",
-      "url": "https://allafrica.com/stories/202612070037.html",
-      "time": "2026-12-07T13:13:22+09:00",
-      "timeAgo": "1h ago",
-      "topic": "Politics",
-      "country": "Nigeria",
-      "keywords": [
-        "nigeria",
-        "camp",
-        "players"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "Africa: South Africa Dismisses Mutharika Residency Claims As Fake News",
-      "desc": "[Nyasa Times] The South African government has dismissed as false claims circulating on social media that President Peter Mutharika has applied for permanent re…",
-      "url": "https://allafrica.com/stories/202612070030.html",
-      "time": "2026-12-07T12:24:13+09:00",
-      "timeAgo": "2h ago",
-      "topic": "Politics",
-      "country": "South Africa",
-      "keywords": [
-        "south",
-        "dismisses",
-        "mutharika"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "Death toll in central Nigeria village attacks rises to 98",
-      "desc": "Community leader says more bodies have been discovered in different locations following the attacks.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
-      "time": "2026-12-07T12:04:49+09:00",
-      "timeAgo": "2h ago",
-      "topic": "Politics",
-      "country": "Nigeria",
-      "keywords": [
-        "death",
-        "toll",
-        "central"
-      ],
-      "src": "Al Jazeera",
-      "badge": "b-aj"
-    },
-    {
-      "title": "PFL Africa: Rwanda - Everything to Know About the Finals - MMA Sucka",
-      "desc": "PFL Africa: Rwanda - Everything to Know About the Finals&nbsp;&nbsp;MMA Sucka",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLTN2dUtqUXkyN1VpMTNEQjdtdC1GYW9ub2pPbHlORTZxQ3FfWVkwTmo3dmVXUk9MM3lqQ0g4cVdkUEQ2b0RnVk9TQ0lmSHlCOTNJaVJiQjdieW8yTzdKSFJvU3Y3Qm9KM083QTUzNlBPcFdxdFV0WXdpWlNiWnRlVG5YLXVmVW11dGE3dw?oc=5",
-      "time": "2026-12-07T09:26:48+09:00",
-      "timeAgo": "5h ago",
+      "title": "European nations plan to deport migrants to Rwanda. How did that go last time? - The Christian Science Monitor",
+      "desc": "European nations plan to deport migrants to Rwanda. How did that go last time?&nbsp;&nbsp;The Christian Science Monitor",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNmw3d3dSSl9URGU2QWRrV0hGdHZ1UjUyd1ZrRU5WbVE0NkVua1FFS3NUZl90dUVlOVhVb29TelB4eWZ5M3VzaG5Wb0RFVGdKckNqMUtRWC1vNW45TUNEM2hEVUVRMV9wa2hhaFJ6b21ldlBYU0FTWjg4b0h6SlNKR2dJSzhIQlBONGhHQ3lGbzI?oc=5",
+      "time": "2026-12-07T14:00:00+09:00",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Rwanda",
       "keywords": [
-        "rwanda",
-        "everything",
-        "know"
+        "european",
+        "nations",
+        "plan"
       ],
       "src": "Rwanda",
       "badge": "b-rw"
-    },
-    {
-      "title": "PFL Africa: Rwanda Could Be A Historic Night for Nigeria - MMA Sucka",
-      "desc": "PFL Africa: Rwanda Could Be A Historic Night for Nigeria&nbsp;&nbsp;MMA Sucka",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNi1JdmVYdXJLR0JETmQtYkVISHFTeGlvY1R3TE5sV2RRRHZVR1dhVTRmVVFnb0pUd1J1aFV2NjREaE9wejh6SnRQNG52bU1fOFctX3dnYnpnT3gyZmsyQXR1U2phTEEzWlZpb3ZkTy1USlRqYzBYbkNmZ0JnUGQwNkxYOFItN19GMzNPblpn?oc=5",
-      "time": "2026-12-07T09:21:31+09:00",
-      "timeAgo": "5h ago",
-      "topic": "Society",
-      "country": "Nigeria",
-      "keywords": [
-        "rwanda",
-        "could",
-        "historic"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
-      "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
-      "desc": "Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
-      "time": "2026-12-07T09:04:59+09:00",
-      "timeAgo": "5h ago",
-      "topic": "Society",
-      "country": "Zimbabwe",
-      "keywords": [
-        "justice",
-        "wheels",
-        "inside"
-      ],
-      "src": "Al Jazeera",
-      "badge": "b-aj"
     },
     {
       "title": "DRC-Rwanda: Massad Boulos recalls ambitions of Washington Accords one year after signing - ACP | Agence Congolaise de Presse",
       "desc": "DRC-Rwanda: Massad Boulos recalls ambitions of Washington Accords one year after signing&nbsp;&nbsp;ACP | Agence Congolaise de Presse",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlktcUs1REdnNTdQOFI5bkp3TjJzMjdzVEFzOTl3VXBUdGhJRkVDS0tNZDg3OW1wcEFSSWpSY3lsbUo3bmZWY3ZZazZYLVpRdzZsWFdTdkxKdUt3ekN1bmtxODdRb0d2SDQtV2J1SG1PVVFHYmt3Vkd0NWkwTlBIbTJIZW5Tb1lsRU5MSlVfdmw5c0JuQmhzRTRJaXRuektwWFp4LXU1OV9BT0Rfa0prRQ?oc=5",
       "time": "2026-12-07T08:29:15+09:00",
-      "timeAgo": "6h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "DRC",
       "keywords": [
@@ -303,43 +909,11 @@
       "badge": "b-rw"
     },
     {
-      "title": "Imigongo art: 4 colours, one craft from Rwanda's east - DNE Africa",
-      "desc": "Imigongo art: 4 colours, one craft from Rwanda's east&nbsp;&nbsp;DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPelN4YmxqU0tBMXN4bXJFVEVUUFRZTUpXX1NVcndCUTY3T3pSUUJhdFRSSWNDY2xud2pwWm5mZVo2bG0tYnBaMW1USi1HWW9GbUZnQ3JudGpLRXByLXNOUDVCMnc?oc=5",
-      "time": "2026-12-07T08:27:44+09:00",
-      "timeAgo": "6h ago",
-      "topic": "Society",
-      "country": "Rwanda",
-      "keywords": [
-        "imigongo",
-        "colours",
-        "craft"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
-      "title": "Qatar PM says Middle East security must come from within the region",
-      "desc": "Sheikh Mohammed says restoring Palestinians&#039; rights is key to regional stability and normalisation with Israel.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-      "time": "2026-12-07T07:19:56+09:00",
-      "timeAgo": "7h ago",
-      "topic": "Society",
-      "country": "Regional",
-      "keywords": [
-        "qatar",
-        "middle",
-        "east"
-      ],
-      "src": "Al Jazeera",
-      "badge": "b-aj"
-    },
-    {
       "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
       "desc": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
       "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
       "time": "2026-12-07T06:15:58+09:00",
-      "timeAgo": "8h ago",
+      "timeAgo": "1d ago",
       "topic": "Politics",
       "country": "Regional",
       "keywords": [
@@ -351,27 +925,11 @@
       "badge": "b-nyt"
     },
     {
-      "title": "Niyobuhungiro Elysee: One Conversation, Thousands of Questions, and the Birth of IHCRI-Rwanda - Oncodaily",
-      "desc": "Niyobuhungiro Elysee: One Conversation, Thousands of Questions, and the Birth of IHCRI-Rwanda&nbsp;&nbsp;Oncodaily",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ybmlLUGQyTVhteGFoU3MwLXBURWNhaFlBVF9qUWItZmQyMXhoUzFJclZKQTY2UE5WSEJYcWFvU1p4bmpfcHZ3dlpveXZpUGFQOWRaLU1MWmVOaWJkckhXTDhnY2FsNWd5?oc=5",
-      "time": "2026-12-07T04:09:24+09:00",
-      "timeAgo": "10h ago",
-      "topic": "Society",
-      "country": "Rwanda",
-      "keywords": [
-        "niyobuhungiro",
-        "elysee",
-        "conversation"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
       "title": "Africa: Q&#x26;amp;A With Acrow Bridge's Paul Sullivan - #USAfricaBizSummit2026",
       "desc": "[L'Express] Quels enjeux, quelles opportunit&#xE9;s et quelles perspectives pour les relations &#xE9;conomiques entre l'Afrique et les &#xC9;tats-Unis ? &#xC0; …",
       "url": "https://allafrica.com/stories/202612060163.html",
       "time": "2026-12-07T03:49:43+09:00",
-      "timeAgo": "11h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -383,43 +941,11 @@
       "badge": "b-aa"
     },
     {
-      "title": "Africa: Q&#x26;amp;A With ABSA Group's Sola Adegbesan  - #USAfricaBizSummit2026",
-      "desc": "[L'Express] Sola Adegbesan, Managing Executive, Corporate and Investment Banking (CIB) Africa Regions at ABSA Group, discusses how African markets can capitalis…",
-      "url": "https://allafrica.com/stories/202612060161.html",
-      "time": "2026-12-07T03:03:29+09:00",
-      "timeAgo": "11h ago",
-      "topic": "Economy",
-      "country": "Regional",
-      "keywords": [
-        "absa",
-        "group",
-        "sola"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "desc": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "time": "2026-12-07T02:18:08+09:00",
-      "timeAgo": "12h ago",
-      "topic": "Conflict",
-      "country": "Nigeria",
-      "keywords": [
-        "dozens",
-        "killed",
-        "attacks"
-      ],
-      "src": "BBC",
-      "badge": "b-bbc"
-    },
-    {
       "title": "Africa: Senior U.S. Government Delegation of 48 Officials To Attend 2026 U.S.-Africa Business Summit In Mauritius",
       "desc": "[Corporate Council on Africa] Under Secretary of State for Political Affairs Allison M. Hooker to lead high-level delegation representing U.S. diplomatic, trade…",
       "url": "https://allafrica.com/stories/202612060160.html",
       "time": "2026-12-07T02:15:07+09:00",
-      "timeAgo": "12h ago",
+      "timeAgo": "1d ago",
       "topic": "Politics",
       "country": "Mauritius",
       "keywords": [
@@ -435,7 +961,7 @@
       "desc": "U Rwanda rwagaragaje aho ruhagaze ku bihano bifatirwa u Burusiya&nbsp;&nbsp;IGIHE",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYmZKT0RfT0lGUktqN0hZWm1UcVo0Uk51Mjd5cC1iMWJDajJxLXVnNFN6N0dhT3ZOX2NjZk9yLWx2US1jVVlCVzgxY1U0MkxoNGxORmZzRktqb3NFUnZLdEFCN2hSRk8tTGhqTm9lamhnSVQ2UHRMLW1zUjdNbEVVUlBYX2NWbGdwWGg3bHZpZjIxUE1EWWdKdy1RUGxHSjg2TFhjV1BmbnRhNmxZWUk0TVdHMUxKZ0RMaHFOYzhpUFdzYjVhaG1yVWhzbw?oc=5",
       "time": "2026-12-07T01:08:50+09:00",
-      "timeAgo": "13h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Rwanda",
       "keywords": [
@@ -447,59 +973,11 @@
       "badge": "b-rw"
     },
     {
-      "title": "Senegal president vows 'solutions' to migration after latest tragedy",
-      "desc": "Senegalese President Bassirou Diomaye Faye visits families in Bargny, a suburb near Dakar, after a migrant pirogue tragedy that left people missing and presumed…",
-      "url": "http://www.africanews.com/2026/12/06/senegal-president-vows-solutions-to-migration-after-latest-tragedy/",
-      "time": "2026-12-07T00:16:20+09:00",
-      "timeAgo": "14h ago",
-      "topic": "Politics",
-      "country": "Senegal",
-      "keywords": [
-        "senegal",
-        "president",
-        "vows"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "New fighting in Somalia's Baidoa as state forces, ex-leader's loyalists clash",
-      "desc": "The clashes are the latest escalation in a dispute over control of South West State. Somalia’s federal government rejected the disputed reelection of regional P…",
-      "url": "http://www.africanews.com/2026/12/06/new-fighting-in-somalias-baidoa-as-state-forces-ex-leaders-loyalists-clash/",
-      "time": "2026-12-06T23:06:13+09:00",
-      "timeAgo": "15h ago",
-      "topic": "Politics",
-      "country": "Somalia",
-      "keywords": [
-        "fighting",
-        "somalia",
-        "baidoa"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "RICA yibutse Warren Buffett, Se w’uwashinze iri shuri mu Rwanda - IGIHE",
-      "desc": "RICA yibutse Warren Buffett, Se w’uwashinze iri shuri mu Rwanda&nbsp;&nbsp;IGIHE",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1BPeER4STByNG9FVF9DeWlOby1SYXN5bHMxU0FHSU15c3dJYk9QMlB5YzhfUWJyZ0VBVFBabTBuOHhfZFRGZW4tdVdwUEI5RkVjQVAzcGt5cFZvQmVKWHYtU1lEQ1VkcGNiVndsU1lRdnBnYW9RcFcxd290LVJ4VU5aejl1LVZrcVI4RkFhV1laTHZ3YzRRMVRR?oc=5",
-      "time": "2026-12-06T22:31:47+09:00",
-      "timeAgo": "16h ago",
-      "topic": "Conflict",
-      "country": "Rwanda",
-      "keywords": [
-        "rica",
-        "yibutse",
-        "warren"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
       "title": "DR Congo: Ibihugu birimo Amerika, Ubufaransa n'Ubwongereza byasabye u Rwanda kureka gufasha FRN no gucyura ingabo zarwo - BBC",
       "desc": "DR Congo: Ibihugu birimo Amerika, Ubufaransa n'Ubwongereza byasabye u Rwanda kureka gufasha FRN no gucyura ingabo zarwo&nbsp;&nbsp;BBC",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVLUhiZndKX3dUTW5zRXJ5MzhvZWF6M25CQWlUa1ZyMG90dUJHY2hNTFBPclRRWVRYT19BYVF4TWpBOFlvRzdoWmxXZk9HbEpmRUpBbzNSM3lweGktWVHSAWNBVV95cUxPaWYtR1I1eWVqblN6ci1WVi1zc1dZN3NCTzJnNE9va0s5NkI2ZVVTYU5saWNXQW5JUy1jOGdhaWtXdXk4UldYSjRxV1NyRVJuV1otdzFoM0dsWm5iTGozVjNXN3M?oc=5",
       "time": "2026-12-06T19:23:21+09:00",
-      "timeAgo": "19h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "DRC",
       "keywords": [
@@ -515,7 +993,7 @@
       "desc": "In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate…",
       "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
       "time": "2026-12-06T19:09:03+09:00",
-      "timeAgo": "19h ago",
+      "timeAgo": "1d ago",
       "topic": "Politics",
       "country": "Senegal",
       "keywords": [
@@ -527,27 +1005,11 @@
       "badge": "b-nyt"
     },
     {
-      "title": "Senegal: 28 migrants repatriated to Dakar after pirogue tragedy",
-      "desc": "Twenty-eight migrants are repatriated to Dakar from Dakhla in Western Sahara as part of an operation to return 3,100 Senegalese nationals following a migrant bo…",
-      "url": "http://www.africanews.com/2026/12/06/senegal-28-migrants-repatriated-to-dakar-after-pirogue-tragedy/",
-      "time": "2026-12-06T18:14:23+09:00",
-      "timeAgo": "20h ago",
-      "topic": "Society",
-      "country": "Senegal",
-      "keywords": [
-        "senegal",
-        "migrants",
-        "repatriated"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
       "title": "'Cutting contact with my family was devastating, but I found peace'",
       "desc": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
       "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-06T17:58:29+09:00",
-      "timeAgo": "21h ago",
+      "timeAgo": "2d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -563,7 +1025,7 @@
       "desc": "Barrow, of the National People's Party, faces six challengers in the small West African country, which is almost entirely surrounded by Senegal",
       "url": "http://www.africanews.com/2026/12/05/president-adama-barrow-casts-ballot-in-gambian-election/",
       "time": "2026-12-06T00:33:25+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Politics",
       "country": "Senegal",
       "keywords": [
@@ -579,7 +1041,7 @@
       "desc": "The color has become a symbol of a community campaign challenging stigma and discrimination against people with disabilities",
       "url": "http://www.africanews.com/2026/12/05/bright-purple-fences-in-south-africa-help-push-against-disability-stigma/",
       "time": "2026-12-05T22:02:35+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Society",
       "country": "South Africa",
       "keywords": [
@@ -591,27 +1053,11 @@
       "badge": "b-an"
     },
     {
-      "title": "The £15,000 Sniffer Dogs Helping Rangers Track Poachers in Mozambique, Tanzania and Rwanda, and a Profess - The Times of India",
-      "desc": "The £15,000 Sniffer Dogs Helping Rangers Track Poachers in Mozambique, Tanzania and Rwanda, and a Profess&nbsp;&nbsp;The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQZUJ2SGNJNjBEUEtCSGlXbk1hQzliTmJDcEQtM1dSSUtSOExUYnNpWHJQWW9uSmxYeENIRHhrRmNHeW0wQVhEbUhaSHBEaEVSZlEwVkRzR3g2eHQzeUVyVDN0M1c5cDhQenBGMk9RTHV2b1Y4dWVTdEhQNVVNeEFzeTZiaFZvaHNEY3FYdEFaVVNrQkdDWUNlSC1vMmVJTGdUeE8yT0hhWmxoWEJiaWEzVVhLZFNSMWx0dFp4NW5xMXc0bV91eHJ0a1pSeFpOMmt4ekd3Si1aSTVWSy1JTFJGZnJGYURldXZwb3VqcjJ0VFl1X29zT3JlajFYbmNsa19oRTQ5eDl3cGVDN292aWV6c3ltVm9acnI0UnhFbi16aFFvSnFlRldvb1hIWmZXN2c1c2hPTzlHeXpHSkhhV3NLOVMxWHk2TzkzSWJ1Ny1IQnTSAdYCQVVfeXFMUHdlRXhUZnBlRXhnN2I3ZmNLNk1qUjJRN1oyRDdvX21USXJwUTRYQW52b1dSbDEzbGk5X0JWNEt3b01KQkZLUEx5Q0lWbU44R3BsVlZEeGdWYm1ZdVJYcmJzWFJtRC11OEVGdFBLb3JYcXcxWGVfeG9ycDZBSWd0TnFBalFxWktYZEhVUnMtUDBxZGxRWXpUSHh0dnJQMFI4VkxEa0w5Ym5XLWNOSHl4TTAyQ0ppQk16S1oyTlZzOTRPdktRdmJURFJoQmtKMXpuZVFDUHI1clBlYWxESDR2SWZyNk5KbV9OaW5Qb3lwUHF5NEs2WTNnSzAzaThPR0oyWEhKc21MS0FhZFlZNS1oNGVUT0RVcTNJU0thVXdvZWJYLVdMY2xsU1kxUWVScWFMekVHWDF0Rko1UHhUbzJ6ZVFUSWZXZ2JKeE5hZk9LUGI4TUhzQWZ3?oc=5",
-      "time": "2026-12-05T21:23:00+09:00",
-      "timeAgo": "1d ago",
-      "topic": "Society",
-      "country": "Tanzania",
-      "keywords": [
-        "sniffer",
-        "dogs",
-        "helping"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
       "title": "Fans celebrate fallen music star Jose Chameleone at concert in Kampala",
       "desc": "On the night he was supposed to perform his farewell concert, Ugandan music legend Jose Chameleone lay in a coffin on stage on Friday",
       "url": "http://www.africanews.com/2026/12/05/fans-celebrate-fallen-music-star-jose-chameleone-at-concert-in-kampala/",
       "time": "2026-12-05T20:38:40+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Society",
       "country": "Uganda",
       "keywords": [
@@ -623,27 +1069,11 @@
       "badge": "b-an"
     },
     {
-      "title": "Intambwe nshya mu mubano w’u Rwanda n’u Bubiligi: Chargé d’Affaires yageze i Kigali - IGIHE",
-      "desc": "Intambwe nshya mu mubano w’u Rwanda n’u Bubiligi: Chargé d’Affaires yageze i Kigali&nbsp;&nbsp;IGIHE",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVVGTVAxeHF5ZF93dUpWSHpHYXY2WjNVamdxdVA1R0c1d3Y4NG5HUVdaRWktZm9QWDdtNkdDR0tWRWNYZHRXYWJGVUxsakp5UU1LVW50dzBUbXFCczhMUEpmRjJvWUY1S3p4QlJWTFN5Yno0THFna2dMdF8wUkNpSGY4cW85aHZLNmFUUlQxSmNCc2duV08wZkpFSm1TejEyM2RPR1VPcmdxUEl0OU1OYzkyZw?oc=5",
-      "time": "2026-12-05T19:41:45+09:00",
-      "timeAgo": "1d ago",
-      "topic": "Society",
-      "country": "Rwanda",
-      "keywords": [
-        "intambwe",
-        "nshya",
-        "mubano"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
       "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
       "desc": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf all…",
       "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
       "time": "2026-12-05T14:01:19+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Politics",
       "country": "Sudan",
       "keywords": [
@@ -659,7 +1089,7 @@
       "desc": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
       "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-05T10:42:21+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Politics",
       "country": "South Africa",
       "keywords": [
@@ -671,27 +1101,11 @@
       "badge": "b-bbc"
     },
     {
-      "title": "South Africa’s Union Buildings receive UNESCO heritage recognition",
-      "desc": "South Africa’s Union Buildings have received a UNESCO World Heritage plaque, recognising the site’s place in the country’s struggle for freedom and democracy.",
-      "url": "http://www.africanews.com/2026/12/04/south-africas-union-buildings-receive-unesco-heritage-recognition/",
-      "time": "2026-12-05T05:57:39+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Society",
-      "country": "South Africa",
-      "keywords": [
-        "south",
-        "union",
-        "buildings"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
       "title": "Polk County man from Rwanda sues feds over six-year delay in asylum case - Iowa Capital Dispatch",
       "desc": "Polk County man from Rwanda sues feds over six-year delay in asylum case&nbsp;&nbsp;Iowa Capital Dispatch",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVhzVHlYNWhQZGJsdXpXdERhRHNrVm9YVkdlaU5aWG1ya1RiaDJFSURvQ1BwMUt0M1RuX002eUY2VEp5QW1qWUdDWUxCUjhTQ1VZcWtnM244cnZ5aDFtUzB5cVJHM09Ia0VKaDRKalhIYndITzAwUXFtcC0yeENTNThCNENDSmxJR2hKOFAwOWpXRmpOYmplcndvcjd6MGpUd2lfOUsydWE2ZzZRMmlGLXVWdTF5RGs?oc=5",
       "time": "2026-12-05T05:43:23+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Society",
       "country": "Rwanda",
       "keywords": [
@@ -703,298 +1117,11 @@
       "badge": "b-rw"
     },
     {
-      "title": "Burkina Faso withdraws from global extractive transparency initiative",
-      "desc": "Burkina Faso is withdrawing from the international Extractive Industries Transparency Initiative, known as EITI, as the government establishes a new national bo…",
-      "url": "http://www.africanews.com/2026/12/04/burkina-faso-withdraws-from-global-extractive-transparency-initiative/",
-      "time": "2026-12-05T03:29:00+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Politics",
-      "country": "Burkina Faso",
-      "keywords": [
-        "burkina",
-        "faso",
-        "withdraws"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "desc": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "time": "2026-12-05T01:52:39+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Society",
-      "country": "Morocco",
-      "keywords": [
-        "adidas",
-        "mosaic",
-        "fuelling"
-      ],
-      "src": "BBC",
-      "badge": "b-bbc"
-    },
-    {
-      "title": "DR Congo–Rwanda: One year after Washington peace deal, violence persists",
-      "desc": "One year after its signing, the Washington agreement continues to face a major test: effective implementation. For the people of eastern DR Congo, beyond diplom…",
-      "url": "http://www.africanews.com/2026/12/04/dr-congorwanda-one-year-after-washington-peace-deal-violence-persists/",
-      "time": "2026-12-05T01:41:36+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Conflict",
-      "country": "DRC",
-      "keywords": [
-        "congo",
-        "rwanda",
-        "year"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "TikTok removes migrant boat videos after Senegal police complaint – Reuters Exclusive",
-      "desc": "TikTok has begun removing migration-related content that violates its guidelines after Senegal's National Police requested a crackdown on videos encouraging irr…",
-      "url": "http://www.africanews.com/2026/12/04/tiktok-removes-migrant-boat-videos-after-senegal-police-complaint-reuters-exclusive/",
-      "time": "2026-12-05T01:38:34+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Society",
-      "country": "Senegal",
-      "keywords": [
-        "tiktok",
-        "removes",
-        "migrant"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "Pix of the Day, 4th December 2026: In Senegal, residents flee Bargny",
-      "desc": "For generations, residents of Bargny have made a decent living from fishing. However, climate change and industrial trawlers have depleted fish stocks",
-      "url": "http://www.africanews.com/2026/12/04/pix-of-the-day-4th-december-2026-in-senegal-residents-flee-bargny/",
-      "time": "2026-12-05T00:52:42+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Environment",
-      "country": "Senegal",
-      "keywords": [
-        "december",
-        "senegal",
-        "residents"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "DR Congo–Rwanda: One year after Washington peace deal, violence persists - Africanews",
-      "desc": "DR Congo–Rwanda: One year after Washington peace deal, violence persists&nbsp;&nbsp;Africanews",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOVdsSjlpc3YtUmFGUWljQ3ZaemlEamRZNzh1dEtkUXQtRkVJaEY1T3Z6cklPa2VfNElvbzVKenItendHUF9WWG1PVzlDMThUbktHM1JyVGt4c2NUWVdzWnlvaXJxTno1SUZRUVlTN0lqV1lQNzQ2Skhpci1BUy1ybjJfU3ljbW5wb2pneUN4czZxUW1DOWozaTVNRm5SNVBIZWs3eXNNalphYXZ40gGyAUFVX3lxTE9nTTBNdUxLYUdmZEhNV3pCZTJHOVdEblBwVk5uSEFiWHYxTW5wRWJvWUswd0plRHdDUFdMWllBYzJhWUxpanctMTNpajBnOUxvM3FzcUJhcHNPOGZ6dDR5UGxtenNwa1M5R21hQzgwZGh4aWtxWUxVNXM1R2RtQUpLaXVoc2F1N1NyU0VMVVpNU29mRDdhU1hDVlVyMVNOMzdRQ1ZWak9DZDlGZzlSY2pZYlE?oc=5",
-      "time": "2026-12-04T23:55:45+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Conflict",
-      "country": "DRC",
-      "keywords": [
-        "congo",
-        "rwanda",
-        "year"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
-      "title": "Drought and insecurity deepen humanitarian crisis in South Sudan’s Warrap State",
-      "desc": "The crisis in Warrap reflects wider food insecurity across South Sudan, where conflict, displacement, climate shocks and economic difficulties continue to under…",
-      "url": "http://www.africanews.com/2026/12/04/drought-and-insecurity-deepen-humanitarian-crisis-in-south-sudans-warrap-state/",
-      "time": "2026-12-04T23:45:33+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Environment",
-      "country": "Sudan",
-      "keywords": [
-        "drought",
-        "insecurity",
-        "deepen"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "Rising migrant departures from West Africa highlight need for legal routes to Europe",
-      "desc": "Migration policy analyst and consultant Souleymane Aliou Diallo says the limited prospects of obtaining visas are pushing young Africans towards irregular migra…",
-      "url": "http://www.africanews.com/2026/12/04/rising-migrant-departures-from-west-africa-highlight-need-for-legal-routes-to-europe/",
-      "time": "2026-12-04T23:02:43+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Conflict",
-      "country": "Regional",
-      "keywords": [
-        "rising",
-        "migrant",
-        "departures"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "Africa: Women and Youth Must Shape Africa's Science Diplomacy",
-      "desc": "[Health-e] African expertise must shape global scientific negotiations. Women and youth must influence science policy and diplomacy. Africa must share equitably…",
-      "url": "https://allafrica.com/stories/202612040371.html",
-      "time": "2026-12-04T21:56:45+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Society",
-      "country": "Regional",
-      "keywords": [
-        "women",
-        "youth",
-        "must"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "Drone attacks overwhelm hospital as fighting intensifies in eastern DR Congo",
-      "desc": "The organisation warns that without improved humanitarian access and greater protection for civilians, the worsening conflict will continue to deepen the humani…",
-      "url": "http://www.africanews.com/2026/12/03/drone-attacks-overwhelm-hospital-as-fighting-intensifies-in-eastern-dr-congo/",
-      "time": "2026-12-04T20:30:21+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Conflict",
-      "country": "DRC",
-      "keywords": [
-        "drone",
-        "attacks",
-        "overwhelm"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "Africa: COP32 - Philanthropy as a Lever for Africa's Financial and Climate Sovereignty",
-      "desc": "[allAfrica] As COP32, scheduled for November 2027 in Addis Ababa, approaches, African climate stakeholders are calling for a reassessment of philanthropy's role…",
-      "url": "https://allafrica.com/stories/202612040286.html",
-      "time": "2026-12-04T19:49:15+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Environment",
-      "country": "Ethiopia",
-      "keywords": [
-        "philanthropy",
-        "lever",
-        "financial"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "New cultural row between Morocco and Algeria over UNESCO ceramic art listing",
-      "desc": "UNESCO on Thursday added Algeria's zellige mosaic art to its intangible heritage list, an artform Morocco claims as its cultural heritage.",
-      "url": "http://www.africanews.com/2026/12/04/new-cultural-row-between-morocco-and-algeria-over-unesco-ceramic-art-listing/",
-      "time": "2026-12-04T19:32:11+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Society",
-      "country": "Morocco",
-      "keywords": [
-        "cultural",
-        "between",
-        "morocco"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "Young Africans increasingly keen to study and work in China, report shows",
-      "desc": "Economic and educational opportunities remain key drivers of migration in several African countries.",
-      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-      "time": "2026-12-04T18:59:28+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Society",
-      "country": "Regional",
-      "keywords": [
-        "young",
-        "africans",
-        "increasingly"
-      ],
-      "src": "BBC",
-      "badge": "b-bbc"
-    },
-    {
-      "title": "Search continues for missing following migrant boat tragedy in Mauritania",
-      "desc": "Families in the Senegalese coastal town of Bargny are mourning as the search continues for more than 100 missing people.",
-      "url": "http://www.africanews.com/2026/12/04/search-continues-for-missing-following-migrant-boat-tragedy-in-mauritania/",
-      "time": "2026-12-04T18:16:12+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Society",
-      "country": "Senegal",
-      "keywords": [
-        "search",
-        "continues",
-        "missing"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "Africa: All of Africa Today - December 4, 2026",
-      "desc": "[allAfrica]",
-      "url": "https://allafrica.com/stories/202612040128.html",
-      "time": "2026-12-04T15:59:04+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Society",
-      "country": "Regional",
-      "keywords": [
-        "today",
-        "december"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "Africa: African Leaders Push to End Reliance on Outside Money",
-      "desc": "[DW] Ghanaian President John Mahama signed a number of memoranda of understanding to move toward a financially healthier Africa that's less reliant on foreign c…",
-      "url": "https://allafrica.com/stories/202612040127.html",
-      "time": "2026-12-04T15:57:31+09:00",
-      "timeAgo": "2d ago",
-      "topic": "Politics",
-      "country": "Ghana",
-      "keywords": [
-        "leaders",
-        "push",
-        "reliance"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
-      "title": "Constitutional changes could see Abiy Ahmed become Ethiopia’s president",
-      "desc": "Ethiopia approved on Thursday constitutional changes that will pave the way for current prime minister Abiy Ahmed to become president.",
-      "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
-      "time": "2026-12-04T05:30:37+09:00",
-      "timeAgo": "3d ago",
-      "topic": "Politics",
-      "country": "Ethiopia",
-      "keywords": [
-        "constitutional",
-        "changes",
-        "could"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "Nigeria’s cost crisis pushes former banker to street trading",
-      "desc": "The 40-year-old's antics have put a spotlight on the economic hardship in Nigeria, Africa's most populous country, whose vast oil wealth has not benefited many …",
-      "url": "http://www.africanews.com/2026/12/03/nigerias-cost-crisis-pushes-former-banker-to-street-trading/",
-      "time": "2026-12-04T04:42:00+09:00",
-      "timeAgo": "3d ago",
-      "topic": "Economy",
-      "country": "Nigeria",
-      "keywords": [
-        "nigeria",
-        "cost",
-        "crisis"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
       "title": "South Africa and Rwanda to Lose AGOA Duty-Free Benefits Jan. 1, 2027 - The National Law Review",
       "desc": "South Africa and Rwanda to Lose AGOA Duty-Free Benefits Jan. 1, 2027&nbsp;&nbsp;The National Law Review",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdzBiR0ZTcnFoc2dDOWtSa3M3dWtKQ1JHcmlhR09rTjRXcWpsMlVTdjZYak5DbngyYUVyeW9YVGNWM3N6dTh4RE93bjN4MU5LYXNFNHV3Mk1DRVFDMTdYaC03TnZ5MzJlZHJEZmtibzd0cWNFZ0ltYjBTU3I1T3ZwRm5tSXlTS29vV2g0c0gxVUJJelpqUGY2SWJCc0rSAaIBQVVfeXFMTjF2MTZmbTlmUzFOREczNXkzNG5PSTl4ZTY0OUlGcmUwVWtDYmp3NEdCLWY0YU5WcjM2MHhGYndFVnBBTTg0SkZzZkw4TncxdmxzU01sdEVnQllSYTBHV2YtZHppd0oycVRKYUFDdmNCZm5nUk9VVnNlY2I3dU1wOFNvVVkyQ2FKNG5hUHpHS3dqTzVlQ1ZST0s0UFRkc3F0Y3h3?oc=5",
       "time": "2026-12-04T04:01:09+09:00",
-      "timeAgo": "3d ago",
+      "timeAgo": "4d ago",
       "topic": "Society",
       "country": "South Africa",
       "keywords": [
@@ -1006,27 +1133,11 @@
       "badge": "b-rw"
     },
     {
-      "title": "Senegal navy rescues 1,350 migrants from nine boats",
-      "desc": "The Senegalese Navy says it is continuing its sea rescue operations amid attempts at irregular migration. In a statement released on Wednesday, December 2, the …",
-      "url": "http://www.africanews.com/2026/12/03/senegal-navy-rescues-1350-migrants-from-nine-boats/",
-      "time": "2026-12-04T03:48:48+09:00",
-      "timeAgo": "3d ago",
-      "topic": "Society",
-      "country": "Senegal",
-      "keywords": [
-        "senegal",
-        "navy",
-        "rescues"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
       "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
       "desc": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
       "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-04T01:46:35+09:00",
-      "timeAgo": "3d ago",
+      "timeAgo": "4d ago",
       "topic": "Society",
       "country": "Senegal",
       "keywords": [
@@ -1038,27 +1149,11 @@
       "badge": "b-bbc"
     },
     {
-      "title": "What we know about the Senegal migrant boat tragedy",
-      "desc": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
-      "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-      "time": "2026-12-04T01:26:47+09:00",
-      "timeAgo": "3d ago",
-      "topic": "Society",
-      "country": "Senegal",
-      "keywords": [
-        "what",
-        "know",
-        "about"
-      ],
-      "src": "BBC",
-      "badge": "b-bbc"
-    },
-    {
       "title": "Greece: Timeline for planned deportations to Rwanda made public - InfoMigrants",
       "desc": "Greece: Timeline for planned deportations to Rwanda made public&nbsp;&nbsp;InfoMigrants",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWdJS3FPOHQ5QWZYVFBWYU13TXIyTk9xaC1SOXhNQnUyeXhZVDJ0Zm9PN2JZV3p0SmN3Wnk1SlNDQ2hOY19uNjZ0dVQ3RGgtNVFVdGFhLUVaRWlqYmJjYmZzSmdmVXRfQkVZX2NYc2kyV3FTMmY1elBKWXA2bWtUVDc0OGxCUlR2cl9ibXBROHlncGFiaGExLUFzdUxOcE9HUS1uNG9PYmU?oc=5",
       "time": "2026-12-03T22:31:18+09:00",
-      "timeAgo": "3d ago",
+      "timeAgo": "4d ago",
       "topic": "Society",
       "country": "Rwanda",
       "keywords": [
@@ -1070,42 +1165,11 @@
       "badge": "b-rw"
     },
     {
-      "title": "Germany's plans for Rwanda 'return hubs' face criticism - InfoMigrants",
-      "desc": "Germany's plans for Rwanda 'return hubs' face criticism&nbsp;&nbsp;InfoMigrants",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZENSWlhoRlZkNWRVbmxLTEFwM3Zqa0hQcGI4dk1aS1dlZk9DSWRjTGh2SkdJR0ZVQnBEWnFPbTRsTjRQT2hjZ3I3cnZ0MXk5VkdvYnF0dkk4bmdMV3EtOEgwVU5DV2M0bFk2WkZXaTV4MTk5WGV4bnVZUnJ6dXB3aXZial85RkZEYm1XUDlMSlBldzZPbkQwUmRCRQ?oc=5",
-      "time": "2026-12-03T19:56:30+09:00",
-      "timeAgo": "3d ago",
-      "topic": "Society",
-      "country": "Rwanda",
-      "keywords": [
-        "germany",
-        "plans",
-        "rwanda"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
-      "title": "Africa: All of Africa Today - December 3, 2026",
-      "desc": "[allAfrica] Sudan Welcomes UAE Withdrawal From the Quad",
-      "url": "https://allafrica.com/stories/202612030179.html",
-      "time": "2026-12-03T19:42:22+09:00",
-      "timeAgo": "3d ago",
-      "topic": "Society",
-      "country": "Sudan",
-      "keywords": [
-        "today",
-        "december"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
-    },
-    {
       "title": "An Informal Sisterhood of Women Is Championing African Art",
       "desc": "Through fairs, residencies, museums and libraries, women are building the infrastructure to ensure that African art is celebrated and studied.",
       "url": "https://www.nytimes.com/2026/12/02/arts/design/art-of-collecting-africa-women.html",
       "time": "2026-12-03T11:49:22+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Sport",
       "country": "Regional",
       "keywords": [
@@ -1121,7 +1185,7 @@
       "desc": "The residential building housed about 30 migrants who were expelled to the Central African Republic as part of a Trump administration program that has deported …",
       "url": "https://www.nytimes.com/2026/12/02/us/politics/central-african-republic-migrant-fire.html",
       "time": "2026-12-03T09:18:29+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -1137,7 +1201,7 @@
       "desc": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
       "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
       "time": "2026-12-03T06:31:22+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Politics",
       "country": "Sudan",
       "keywords": [
@@ -1153,7 +1217,7 @@
       "desc": "Achraf Hakimi and Temwa Chawinga are respectively named as men's and women's African footballer of the year at an awards ceremony in Lagos.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmzx9gk5991ko?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-03T06:26:40+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Conflict",
       "country": "Nigeria",
       "keywords": [
@@ -1169,7 +1233,7 @@
       "desc": "As the Ebola virus spreads in eastern Congo, health teams struggle to curb fatal delays in seeking medical care and the widespread desire to treat sick relative…",
       "url": "https://www.nytimes.com/2026/11/17/world/africa/congo-ebola-community-transmission.html",
       "time": "2026-12-03T02:56:18+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Society",
       "country": "DRC",
       "keywords": [
@@ -1181,11 +1245,27 @@
       "badge": "b-nyt"
     },
     {
+      "title": "Germany's plans for Rwanda deportations face criticism - DW.com",
+      "desc": "Germany's plans for Rwanda deportations face criticism&nbsp;&nbsp;DW.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRllTYWZRUDk5VXBzUU1OWjk2d1Rlc0VQeVI5Z0FocnJ6YkpLajMweGpoczBScmgzM0dyRVRpLXdjWVlPSUlNN1NfLU9CSG8teDJvaXVDcW9GTG5EZXE2WDBKaE9PQlU2UlFIVnpmODNqRlBTLUFxdGRLR0IyNVhNakEzdVZES2c5RWdCZGZYc9IBjwFBVV95cUxPbHpaTktSNkd0b3pRZlN3eEZBWGwyQUpkMFZLTXpJZHZ0OEUyZzV3Wl84ankyUlJtUl9ES21ROHlxX0cxcy1pV2V2N00wMkprclhISlpyWUV5b0JBVUthMGhxTkJRVWIxQ0JhZHh6SXlrWEd3bFBJa0I4Zkd3bEVJdFhRTE5Jdm5mcW41Z1F3RQ?oc=5",
+      "time": "2026-12-03T01:58:48+09:00",
+      "timeAgo": "5d ago",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "germany",
+        "plans",
+        "rwanda"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
       "title": "First migrant deportations to Rwanda could take place in April, Greece says - POLITICO.eu",
       "desc": "First migrant deportations to Rwanda could take place in April, Greece says&nbsp;&nbsp;POLITICO.eu",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUdPaWpmQlEwbDFlNHBrWEhqdndVVDRZeUNxVEpDa2d0ZjZnTkRha0JWYlYwUktrajdEd1dnRDBWYnd6SnhvYUNvalRPcEIwNF9ndXRRM0xDVzRQSDhDV3RidUtXdjFqaDFsQzdyRjg4RG1TVVpMRnIycE85SEI1TlVaY2FIa19VUVNlNm9MRTY?oc=5",
       "time": "2026-12-03T01:15:00+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Society",
       "country": "Rwanda",
       "keywords": [
@@ -1197,27 +1277,11 @@
       "badge": "b-rw"
     },
     {
-      "title": "Regent University’s Clinical Psychology Program Partners with Africa New Life Ministries to Expand Global Mental Health Aid in Rwanda - Regent University",
-      "desc": "Regent University’s Clinical Psychology Program Partners with Africa New Life Ministries to Expand Global Mental Health Aid in Rwanda&nbsp;&nbsp;Regent Universi…",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01WjlNOUNLTjFVWl9oN01nVzlXYWtkbzJDTkdEWmdBQlhVRjl2WXRtY1pPZzZVeXpDeVgyWTlDNGNHNjRucFlSTWp3VE9mbWlWM1J6emM4dmxsZmlLSW1EQjFvZEp4ejJJWWVZUFRKSEkxdzc5?oc=5",
-      "time": "2026-12-02T22:48:45+09:00",
-      "timeAgo": "4d ago",
-      "topic": "Humanitarian",
-      "country": "Rwanda",
-      "keywords": [
-        "regent",
-        "university",
-        "clinical"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
       "title": "Why a campaign for children to pray at dawn is causing stir in Algeria",
       "desc": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
       "url": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-02T21:19:47+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Society",
       "country": "Algeria",
       "keywords": [
@@ -1229,11 +1293,27 @@
       "badge": "b-bbc"
     },
     {
+      "title": "[Interview] Migrants deported to Rwanda risk ‘worse conditions’ than at home, genocide-era Belgian diplomat warns - EUobserver",
+      "desc": "[Interview] Migrants deported to Rwanda risk ‘worse conditions’ than at home, genocide-era Belgian diplomat warns&nbsp;&nbsp;EUobserver",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjhRbGYyNzl6VE9LNTNlM29WaXZ0WmVuVnRmeEJNaWJlS1ppWnR6eUM5VzVGUHZkdkNfdEFVYWU0azMwZ2xVaHZkM1BtMXd0WDJfQzk1SVZWUTZwamNsVjlqYVp2cElKVXRHN0JVRHA4ZjduMVlkTkVCODkzV0ZoNGV1dC1EcmhST1JGX0Q3aXhwZnBBWDEybUt5ZW45aGNBVnhUSDQwR0p2Y1RfRkpTbnJmeWJMWjh1UnMwU19MOTItWFVvdkhyZmp1aXNxVzZkZ2x2aXV3?oc=5",
+      "time": "2026-12-02T18:03:00+09:00",
+      "timeAgo": "6d ago",
+      "topic": "Politics",
+      "country": "Rwanda",
+      "keywords": [
+        "interview",
+        "migrants",
+        "deported"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
       "title": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
       "desc": "A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania, officials said.",
       "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
       "time": "2026-12-02T08:54:12+09:00",
-      "timeAgo": "5d ago",
+      "timeAgo": "6d ago",
       "topic": "Humanitarian",
       "country": "Senegal",
       "keywords": [
@@ -1245,27 +1325,11 @@
       "badge": "b-nyt"
     },
     {
-      "title": "Former Rwandan medical student faces genocide charges 32 years after fleeing to escape prosecution, following deportation from US - Business Insider Africa",
-      "desc": "Former Rwandan medical student faces genocide charges 32 years after fleeing to escape prosecution, following deportation from US&nbsp;&nbsp;Business Insider Af…",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWWd5dlFRcy1qX3Mwb0hEdlJlbm1qQ0pfRWtJVFF6aFZKOW5lamZKT0RrT25CQXlZUGVieWVkaFZacDdUZ1lGQjF2dGdXYU1iZVdRZ1BQS3dfRVh5bkFsWWtQbUFLYlpRUzZXc0xLbDhfLXVfR2U4T0o4TjBpSzdVWG4tSEgyYjMtR0VzNG0wWjZkR0NqaF9TbzRZaV84UndVODdsbktoUlU5LUozSW1ZRWhMV3ZrTmMxUEJ1RzlVYkZNRUVWM1BCRHVpaHhTdzRJamc?oc=5",
-      "time": "2026-12-02T01:58:47+09:00",
-      "timeAgo": "5d ago",
-      "topic": "Society",
-      "country": "Rwanda",
-      "keywords": [
-        "former",
-        "rwandan",
-        "medical"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
       "title": "Kenya part company with McCarthy seven months before Afcon",
       "desc": "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-ho…",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-02T01:01:05+09:00",
-      "timeAgo": "5d ago",
+      "timeAgo": "6d ago",
       "topic": "Sport",
       "country": "Kenya",
       "keywords": [
@@ -1281,7 +1345,7 @@
       "desc": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
       "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-02T00:17:25+09:00",
-      "timeAgo": "5d ago",
+      "timeAgo": "6d ago",
       "topic": "Conflict",
       "country": "Burkina Faso",
       "keywords": [
@@ -1291,21 +1355,6 @@
       ],
       "src": "BBC",
       "badge": "b-bbc"
-    },
-    {
-      "title": "Africa: Welcome to the 2026 #USAfricaBusinessSummit",
-      "desc": "[Corporate Council on Africa] The 18th U.S.-Africa Business Summit will be held in Mauritius, one of Africa's most stable, business-friendly, and globally conne…",
-      "url": "https://allafrica.com/stories/202611300582.html",
-      "time": "2026-12-01T04:24:41+09:00",
-      "timeAgo": "6d ago",
-      "topic": "Society",
-      "country": "Mauritius",
-      "keywords": [
-        "welcome",
-        "usafricabusinesssummit"
-      ],
-      "src": "AllAfrica",
-      "badge": "b-aa"
     },
     {
       "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
@@ -1322,22 +1371,6 @@
       ],
       "src": "BBC",
       "badge": "b-bbc"
-    },
-    {
-      "title": "Rwanda deploys lenacapavir as HIV prevalence drops| The New Times - The New Times",
-      "desc": "Rwanda deploys lenacapavir as HIV prevalence drops| The New Times&nbsp;&nbsp;The New Times",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRGlUMlBCQTZWd1dVTWE3VklJX05WQVpvMEM5RHc5TThmZ1RHNm1nbHJ2QzVnTUZ3R1g1b2ZKYzdaZ0NmUVE3SzVSa09Kb2lBTU4wc2VTX20xNnVwdzFlS2ZFcDZrSlJWYWRBNVkyTzYwczN3ZzhXb2t4VnlHa0d2MHU1ejRlbXc3Wlktc1NLVEZpVGRvUjVsTHJZbFVoWGlIeExNWjhB0gGrAUFVX3lxTE56VERmekpYaUJSWlNZR2FZazhGajd3SllzaVhpS0NHOFRSM3h4eE5VX0lnZWF1aW9xRDVlYVdwZ2tWOG5TYVhOeHhMZWgyajJ3TWw2S2lsQVhKeGE5QTVYQU1qQmwyQXBGR1BHWjQ4U0FQYno3aGZQcDNEblp1R2Z4M2xzTWd6NElXbUNkVnNGYlhoc29ZUnktSW4tZzVOSHV2SFk4MllOX0dBVQ?oc=5",
-      "time": "2026-11-30T04:22:30+09:00",
-      "timeAgo": "30 Nov",
-      "topic": "Society",
-      "country": "Rwanda",
-      "keywords": [
-        "rwanda",
-        "deploys",
-        "lenacapavir"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
     },
     {
       "title": "France beat Springboks to win Nations Championship in all-time classic",
@@ -1436,6 +1469,22 @@
       "badge": "b-bbc"
     },
     {
+      "title": "Rwanda hikes rates for fourth time this year with inflation far above target - Reuters",
+      "desc": "Rwanda hikes rates for fourth time this year with inflation far above target&nbsp;&nbsp;Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORk5QQXF5THBPWHNmMG8zSmVyVnZwX2pad0lIcGVPT296UFZQWlZubWt0ZEE0emVPb2NROTVZc2dWanNJeWJkVTBYRTBSei1wV1FyWExrLUhFNGJpbUhZOEwwckpoNlNoLWF2RmlRWlVmY2xxbUFabk1GQzlCbndaMnN1QXFRWHg0Wl9Zb0FfdVhyUDd3Y3FHVUxhMG1Qak5kZ1VCNDNsTXY?oc=5",
+      "time": "2026-11-26T17:00:00+09:00",
+      "timeAgo": "26 Nov",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "rwanda",
+        "hikes",
+        "rates"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
       "title": "Africa C.D.C. Chief Faces Turmoil Over Management Amid Ebola Crisis",
       "desc": "Scrutiny has fallen on Dr. Jean Kaseya, the director general of the Africa Centers for Disease Control and Prevention, after reports of staff intimidation and m…",
       "url": "https://www.nytimes.com/2026/11/25/world/africa/acdc-kaseya-staff-ebola.html",
@@ -1498,70 +1547,6 @@
       ],
       "src": "NYT",
       "badge": "b-nyt"
-    },
-    {
-      "title": "Senegal reinstated as Afcon 2025 winners by court ruling",
-      "desc": "Ten months after the 2025 Africa Cup of Nations final, Senegal are reinstated as champions following a ruling by the Court of Arbitration for Sport.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crn80y2l1404o?at_medium=RSS&at_campaign=rss",
-      "time": "2026-11-25T02:16:09+09:00",
-      "timeAgo": "25 Nov",
-      "topic": "Sport",
-      "country": "Senegal",
-      "keywords": [
-        "senegal",
-        "reinstated",
-        "afcon"
-      ],
-      "src": "BBC",
-      "badge": "b-bbc"
-    },
-    {
-      "title": "Phumzile Mlambo-Ngcuka, South Africa’s First Female Deputy President, Has Died",
-      "desc": "A champion of women’s rights and education, she led the U.N.’s gender equality and empowerment organization after leaving political office. She died at 71.",
-      "url": "https://www.nytimes.com/2026/11/23/world/africa/phumzile-mlambo-ngcuka-dead.html",
-      "time": "2026-11-24T06:12:03+09:00",
-      "timeAgo": "24 Nov",
-      "topic": "Politics",
-      "country": "South Africa",
-      "keywords": [
-        "phumzile",
-        "mlambo",
-        "ngcuka"
-      ],
-      "src": "NYT",
-      "badge": "b-nyt"
-    },
-    {
-      "title": "DR Congo's Bakole to fight Wilder on Fury-Joshua undercard",
-      "desc": "Heavyweight Martin Bakole will face former world champion Deontay Wilder on the undercard of Tyson Fury's fight with Anthony Joshua in Cardiff on 11 December.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cmvg2v0rlzeko?at_medium=RSS&at_campaign=rss",
-      "time": "2026-11-24T00:12:52+09:00",
-      "timeAgo": "24 Nov",
-      "topic": "Sport",
-      "country": "DRC",
-      "keywords": [
-        "congo",
-        "bakole",
-        "fight"
-      ],
-      "src": "BBC",
-      "badge": "b-bbc"
-    },
-    {
-      "title": "Congo warns that EU countries’ Rwanda deportation deal could fund armed militia - POLITICO.eu",
-      "desc": "Congo warns that EU countries’ Rwanda deportation deal could fund armed militia&nbsp;&nbsp;POLITICO.eu",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbU5RYWZTOVk4X2JQU3l0YnZrRWJxRUxISmtsWTQ3M25qMUtaOF9QbkNRX3Zoc0w3czhBUGduM0JwR05hNS1pUkctZE1GdGR0eEI1UmNtak1RQlgySUt3WG5aR0tHMkR6RWdac1lTSUR0VkpRUWFYdVFqM3BpX0YtZ3VoNEJIdw?oc=5",
-      "time": "2026-11-23T17:00:00+09:00",
-      "timeAgo": "23 Nov",
-      "topic": "Economy",
-      "country": "DRC",
-      "keywords": [
-        "congo",
-        "warns",
-        "countries"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
     }
   ]
 }
