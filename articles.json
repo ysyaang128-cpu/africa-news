@@ -1,12 +1,12 @@
 {
-  "updated": "25 Dec 2026 13:32 KST",
-  "count": 96,
+  "updated": "26 Dec 2026 13:30 KST",
+  "count": 97,
   "articles": [
     {
       "title": "Ethiopia",
       "desc": "",
       "url": "https://www.cnn.com/specials/africa/ethiopia?utm_source=section",
-      "time": "2026-12-25T13:32:27.145056+09:00",
+      "time": "2026-12-26T13:30:10.036476+09:00",
       "timeAgo": "0m ago",
       "topic": "Society",
       "country": "Ethiopia",
@@ -20,7 +20,7 @@
       "title": "Nigeria",
       "desc": "",
       "url": "https://www.cnn.com/specials/africa/nigeria?utm_source=section",
-      "time": "2026-12-25T13:32:27.145056+09:00",
+      "time": "2026-12-26T13:30:10.036476+09:00",
       "timeAgo": "0m ago",
       "topic": "Society",
       "country": "Nigeria",
@@ -31,27 +31,283 @@
       "badge": "b-cnn"
     },
     {
-      "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-      "desc": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-      "time": "2026-12-25T12:45:37+09:00",
-      "timeAgo": "46m ago",
-      "topic": "Environment",
-      "country": "DRC",
+      "title": "MahamaCares: After US aid cuts, Ghana looks within",
+      "desc": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+      "time": "2026-12-26T12:54:11+09:00",
+      "timeAgo": "35m ago",
+      "topic": "Politics",
+      "country": "Ghana",
       "keywords": [
-        "cars",
-        "swept",
-        "away"
+        "mahamacares",
+        "cuts",
+        "ghana"
       ],
       "src": "Al Jazeera",
       "badge": "b-aj"
+    },
+    {
+      "title": "Rwanda’s new archbishop gives thanks for a church at peace and paying its own way - Anglican Ink",
+      "desc": "Rwanda’s new archbishop gives thanks for a church at peace and paying its own way&nbsp;&nbsp;Anglican Ink",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2hnSFJVU2NRalhnaVhOZ2lfZkJkazRsMjczVmdvM2wtLTVLanVBS3ZaWFZGcldDeE9ianMtQVV5WWwwb28zR1VvNTNpWWtYNE5UUy1VTEpWUnZoeE81ZUlRVjNuMEZyUms2LU1vWG9GZVR6MElBRlhDbjBJUXdjUm5reEJwamhJWHp5V1NXdG9iaEVVeVdoSW1pNXMwWkZvenJpck5RN3ZMZWtEQTJpVFhwWQ?oc=5",
+      "time": "2026-12-26T11:52:04+09:00",
+      "timeAgo": "1h ago",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "rwanda",
+        "archbishop",
+        "gives"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "Families in DR Congo grieve over Christmas after deadly floods",
+      "desc": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+      "time": "2026-12-26T11:48:15+09:00",
+      "timeAgo": "1h ago",
+      "topic": "Environment",
+      "country": "DRC",
+      "keywords": [
+        "families",
+        "congo",
+        "grieve"
+      ],
+      "src": "Al Jazeera",
+      "badge": "b-aj"
+    },
+    {
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "desc": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "time": "2026-12-26T09:02:20+09:00",
+      "timeAgo": "4h ago",
+      "topic": "Society",
+      "country": "South Africa",
+      "keywords": [
+        "love",
+        "blind",
+        "south"
+      ],
+      "src": "BBC",
+      "badge": "b-bbc"
+    },
+    {
+      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+      "desc": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Da…",
+      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+      "time": "2026-12-26T08:55:27+09:00",
+      "timeAgo": "4h ago",
+      "topic": "Economy",
+      "country": "Nigeria",
+      "keywords": [
+        "least",
+        "killed",
+        "during"
+      ],
+      "src": "NYT",
+      "badge": "b-nyt"
+    },
+    {
+      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "desc": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+      "time": "2026-12-26T05:51:52+09:00",
+      "timeAgo": "7h ago",
+      "topic": "Society",
+      "country": "DRC",
+      "keywords": [
+        "christmas",
+        "gifts",
+        "bring"
+      ],
+      "src": "Al Jazeera",
+      "badge": "b-aj"
+    },
+    {
+      "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+      "desc": "Drone strikes killed three people Friday in Sudan's eastern city of Gedaref, as the army said paramilitary Rapid Support Forces (RSF) fighters had crossed from …",
+      "url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
+      "time": "2026-12-26T05:24:41+09:00",
+      "timeAgo": "8h ago",
+      "topic": "Conflict",
+      "country": "Ethiopia",
+      "keywords": [
+        "three",
+        "dead",
+        "sudan"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Israeli Embassy builds new home for Rwandan genocide survivor - The Jerusalem Post",
+      "desc": "Israeli Embassy builds new home for Rwandan genocide survivor&nbsp;&nbsp;The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BamI0WkluODRtaHpsd0Rpc1FkeDJVaEdmZDIzRmdla01DRnpRTEdnSEg3QjJTWGN4NFJTaW00V0RsWU53M20wdU51dkdYNkpOYzlRMnJldHJha01Q?oc=5",
+      "time": "2026-12-26T05:16:44+09:00",
+      "timeAgo": "8h ago",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "israeli",
+        "embassy",
+        "builds"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "desc": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "time": "2026-12-26T04:26:38+09:00",
+      "timeAgo": "9h ago",
+      "topic": "Society",
+      "country": "South Africa",
+      "keywords": [
+        "south",
+        "influencer",
+        "sbahle"
+      ],
+      "src": "BBC",
+      "badge": "b-bbc"
+    },
+    {
+      "title": "Sahel Alliance bank lacks technical foundation, economist warns",
+      "desc": "The Alliance of Sahel States launched its Confederal Bank for Investment and Development (BCID-AES) last December with an initial capital of 500 billion CFA fra…",
+      "url": "http://www.africanews.com/2026/12/25/sahel-alliance-bank-lacks-technical-foundation-economist-warns/",
+      "time": "2026-12-26T03:52:09+09:00",
+      "timeAgo": "9h ago",
+      "topic": "Economy",
+      "country": "Regional",
+      "keywords": [
+        "sahel",
+        "alliance",
+        "bank"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Congolese breakdancers struggle to gain global recognition",
+      "desc": "A new generation of Congolese dancers are shaping a distinct breakdance style.  \nKinshasa’s annual 100% Breakdance Festival serves as a showcase for the DR Cong…",
+      "url": "http://www.africanews.com/2026/12/25/congolese-breakdancers-struggle-to-gain-global-recognition/",
+      "time": "2026-12-26T01:42:48+09:00",
+      "timeAgo": "11h ago",
+      "topic": "Society",
+      "country": "DRC",
+      "keywords": [
+        "congolese",
+        "breakdancers",
+        "struggle"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Ugandan ex-army chief freed from detention: political party",
+      "desc": "Uganda's former army chief and opposition leader who was arrested earlier this month on charges of subversion has been released, his political party said Friday…",
+      "url": "http://www.africanews.com/2026/12/25/ugandan-ex-army-chief-freed-from-detention-political-party/",
+      "time": "2026-12-25T23:16:06+09:00",
+      "timeAgo": "14h ago",
+      "topic": "Politics",
+      "country": "Uganda",
+      "keywords": [
+        "ugandan",
+        "army",
+        "chief"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "DRC: At least 115 killed in four days of flooding in Kinshasa",
+      "desc": "The flooding has exposed the vulnerability of Kinshasa, a densely populated megacity of around 17 million people, where poor drainage, clogged waterways and ina…",
+      "url": "http://www.africanews.com/2026/12/25/drc-at-least-115-killed-in-four-days-of-flooding-in-kinshasa/",
+      "time": "2026-12-25T21:08:49+09:00",
+      "timeAgo": "16h ago",
+      "topic": "Environment",
+      "country": "DRC",
+      "keywords": [
+        "least",
+        "killed",
+        "four"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "🇷🇼 Extreme poverty in Rwanda more than halved in seven years - www.theangryoptimist.org",
+      "desc": "🇷🇼 Extreme poverty in Rwanda more than halved in seven years&nbsp;&nbsp;www.theangryoptimist.org",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwVUp4Q1hBM2hGdGZlVjRETDZSSlFKbFQtLU03NjJlZHJZbFFlZk83N0ZmeVBvNHY3dkFZd3FEZHNnWThGUmF2YjBPMXFFU0trS3BucVJ0SERxdy1ickxMb2NlMnVzUmFQVXJ4ODJlbjhiVUFNVGpUeTR3?oc=5",
+      "time": "2026-12-25T20:01:08+09:00",
+      "timeAgo": "17h ago",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "extreme",
+        "poverty",
+        "rwanda"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "Catholics in Congo’s Ebola epicenter attend Christmas Eve mass",
+      "desc": "Faithful gathered at the Saint Gustav church Thursday evening in Beni, an eastern Congolese city that has become one of the epicenter of the ongoing Ebola outbr…",
+      "url": "http://www.africanews.com/2026/12/25/catholics-in-congos-ebola-epicenter-attend-christmas-eve-mass/",
+      "time": "2026-12-25T18:46:28+09:00",
+      "timeAgo": "18h ago",
+      "topic": "Society",
+      "country": "DRC",
+      "keywords": [
+        "catholics",
+        "congo",
+        "ebola"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
+    },
+    {
+      "title": "Imbere muri hoteli 11 z’inyenyeri eshanu mu Rwanda (Amafoto) - IGIHE",
+      "desc": "Imbere muri hoteli 11 z’inyenyeri eshanu mu Rwanda (Amafoto)&nbsp;&nbsp;IGIHE",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzMxb1hsd3NncGx4MkwtbnBRaXBrSTFINVNocXV6NENYa0lXWkN0UURlREs1MlpqdVZ2Zmc2bzF2cGdYVWlnbWFoOGo1WHBzUHlpVFRDTUVtN29UWHZ4WjNjNWdCUW1zY1ktYy13TE1LM09BbVVIbU80RUJ2U3FVSWZMYmJSMm81WGFtVEM0Q2FvM0VDTFVCWEE5QTl3cmc?oc=5",
+      "time": "2026-12-25T16:22:43+09:00",
+      "timeAgo": "21h ago",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "imbere",
+        "muri",
+        "hoteli"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
+      "title": "Lagos is buzzing with excitement as \"Detty December\" kicks off",
+      "desc": "The festivities have helped cement Lagos' reputation as a global entertainment destination, drawing members of the Nigerian diaspora and foreign visitors eager …",
+      "url": "http://www.africanews.com/2026/12/25/lagos-is-buzzing-with-excitement-as-detty-december-kicks-off/",
+      "time": "2026-12-25T15:26:04+09:00",
+      "timeAgo": "22h ago",
+      "topic": "Society",
+      "country": "Nigeria",
+      "keywords": [
+        "lagos",
+        "buzzing",
+        "excitement"
+      ],
+      "src": "Africanews",
+      "badge": "b-an"
     },
     {
       "title": "Rwanda Targets $300 Million to Expand Mountain Gorilla Conservation and Support Local Communities - The Voice of Africa",
       "desc": "Rwanda Targets $300 Million to Expand Mountain Gorilla Conservation and Support Local Communities&nbsp;&nbsp;The Voice of Africa",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbENLVUxTOVZrVWZIbGFZd0V1Y1FRSER2T092NUxCX3RGR3M4X21vZjFzNFl2MmtTOEJDcmdTWG5xRXUxRHVwdnpyMWpETm9tcUgwRGJWUkxrQnlYRm91clVfeUxDcmxiQm1MSzQ0S3Y1Yjh2SjhWYzBUN0dPS1JVd3VfSzJVY29GbTZLOE8xTlV5SlU?oc=5",
       "time": "2026-12-25T12:38:29+09:00",
-      "timeAgo": "53m ago",
+      "timeAgo": "1d ago",
       "topic": "Environment",
       "country": "Rwanda",
       "keywords": [
@@ -63,27 +319,11 @@
       "badge": "b-rw"
     },
     {
-      "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-      "desc": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-      "time": "2026-12-25T12:31:33+09:00",
-      "timeAgo": "1h ago",
-      "topic": "Environment",
-      "country": "DRC",
-      "keywords": [
-        "floods",
-        "kill",
-        "least"
-      ],
-      "src": "Al Jazeera",
-      "badge": "b-aj"
-    },
-    {
       "title": "The Nairobi roundabout home to 50 churches",
       "desc": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
       "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-25T09:09:13+09:00",
-      "timeAgo": "4h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Kenya",
       "keywords": [
@@ -99,7 +339,7 @@
       "desc": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
       "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-25T08:14:26+09:00",
-      "timeAgo": "5h ago",
+      "timeAgo": "1d ago",
       "topic": "Environment",
       "country": "DRC",
       "keywords": [
@@ -111,33 +351,17 @@
       "badge": "b-bbc"
     },
     {
-      "title": "Rwanda-backed rebels close in on key Congolese city - Tamil Guardian",
-      "desc": "Rwanda-backed rebels close in on key Congolese city&nbsp;&nbsp;Tamil Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZUlTZjFZQkhaaHhLTGtSYkxPZWF6ZHlPRFNiTWVuLWVrVTc2R0paVGdaTUZjYS13MFBGT3oxUkhJWmpIRjFSaHNnQjRiaDItTkVBNWc1R24tWXpZQlZ2SXNWbFB1T2xOU0VibW5kSmZQSVp0U1ZsekJLNWlFejlaejgwVFY2c01Penlz?oc=5",
-      "time": "2026-12-25T07:22:06+09:00",
-      "timeAgo": "6h ago",
-      "topic": "Conflict",
+      "title": "Abanyarwanda baba mu mahanga bakusanyije arenga miliyoni 300 Frw yo guhangana n’ibiza - IGIHE",
+      "desc": "Abanyarwanda baba mu mahanga bakusanyije arenga miliyoni 300 Frw yo guhangana n’ibiza&nbsp;&nbsp;IGIHE",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWDE5V0NDLUFPR1ZCY0twWW91UEZOMTVHNkh4dVNXc1dMTkhHQUcxeDdqM0tORVo1cm5lcXh2THIyUTN5OWVXc21QMnN0NFRSQzZ6ODA3cGtwSFZ4RlpXbVBVV21GaVp4b3pFT0hnVVp4ZWRMdWFqOU1ESTg1MWFBVWI2X2JJZnhoblRjUWowamdjNTFvU04zQnJfcmFpYTM2Q1FxQ09zOGozdXVSV0xuVDRvS2w5ZXdiTWJGZjhnTQ?oc=5",
+      "time": "2026-12-25T05:12:41+09:00",
+      "timeAgo": "1d ago",
+      "topic": "Society",
       "country": "Rwanda",
       "keywords": [
-        "rwanda",
-        "backed",
-        "rebels"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
-      "title": "Rwanda, Egypt hold joint military cooperation meeting| The New Times - The New Times",
-      "desc": "Rwanda, Egypt hold joint military cooperation meeting| The New Times&nbsp;&nbsp;The New Times",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajExT1Zseko1RTdwT1Q2LTF2V28tNnRXVDJBWXJPaGo1eVdWLUJIWFNyYnZhVXE4djdrZl9PbjcwdVE2NWlfVjhjamN5VnZOSkNpcjFYX1ViOF82Yk9uM3FRREpLY3JLdXhXY0VMcG85WE5EQS1zZmcydXdSQk1PNGhaRW5HcVZ2TFdrWlFfTlgyWjJTQ0FMYnZGSXc2OHhqSHpnMDFOYVNRMTjSAbABQVVfeXFMUFN4R1Q5cXZHNDRMZHFGbzVIZVB4SHRadVE3dzNyZmp4TENjajNqczFaWjdmQm4weElOd01PcElJY0VZdl9nRDkwc2xzOG1HLXlIajF4OGN6c3dzMktjVHhaaHR4SGkxTkwtMDRTUGs3aDE5d2huM2l6QVFnaDAtQV94Zmhjd2pWd2UzbDdJQ09NT0JWU3dNTUJ3ay1KZjQ3VzdQRmZldjV6SzlRaUhMX3A?oc=5",
-      "time": "2026-12-25T05:17:27+09:00",
-      "timeAgo": "8h ago",
-      "topic": "Conflict",
-      "country": "Egypt",
-      "keywords": [
-        "rwanda",
-        "egypt",
-        "hold"
+        "abanyarwanda",
+        "baba",
+        "mahanga"
       ],
       "src": "Rwanda",
       "badge": "b-rw"
@@ -147,7 +371,7 @@
       "desc": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a soccer tournament in northern South Africa, muni…",
       "url": "http://www.africanews.com/2026/12/24/six-dead-after-lightning-strikes-south-africa-football-tournament/",
       "time": "2026-12-25T04:10:52+09:00",
-      "timeAgo": "9h ago",
+      "timeAgo": "1d ago",
       "topic": "Conflict",
       "country": "South Africa",
       "keywords": [
@@ -163,7 +387,7 @@
       "desc": "At least 30 civilians, including women and children, were killed on Monday by unidentified \"armed men\" in a village in eastern Burkina Faso, local sources said …",
       "url": "http://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/",
       "time": "2026-12-25T03:52:50+09:00",
-      "timeAgo": "9h ago",
+      "timeAgo": "1d ago",
       "topic": "Conflict",
       "country": "Burkina Faso",
       "keywords": [
@@ -179,7 +403,7 @@
       "desc": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his…",
       "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
       "time": "2026-12-25T03:49:25+09:00",
-      "timeAgo": "9h ago",
+      "timeAgo": "1d ago",
       "topic": "Politics",
       "country": "Regional",
       "keywords": [
@@ -195,7 +419,7 @@
       "desc": "The zoo hopes the successful birth will pave the way for further breeding in the coming years.",
       "url": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/",
       "time": "2026-12-25T02:47:12+09:00",
-      "timeAgo": "10h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Morocco",
       "keywords": [
@@ -211,7 +435,7 @@
       "desc": "Rwanda: Antoine Cardinal Kambanda avuga ko yishimiye ko Kiliziya zimwe zafunguwe agasaba ko n'izisigaye zifungurwa&nbsp;&nbsp;BBC",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xTThvX2JrUmdLNnhKdndRY1VOYngwMFYxcVpZLXpqN3RxWUxmNHRJcWtmbE00WlJQT3FkdmZ6X0M1REdkNXk4Z0FpLTFxeEhIaFpuaHhoTTNPNklhc2fSAWNBVV95cUxQR0hEMVdBSzhkekdWTWpTQ2pEU052NkdpOXpoQmFUWloxYllIbTFmeFRMWTFJMVVCaFJ4VmRnTnJlemlFSnE2MUxBeHdoNGk1aXAzdWRRemMwbmFLc3NCM1hORGc?oc=5",
       "time": "2026-12-25T02:37:04+09:00",
-      "timeAgo": "10h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Rwanda",
       "keywords": [
@@ -227,7 +451,7 @@
       "desc": "A thick blanket of dust hung over Cairo on Thursday as the Egyptian capital ranked the world's most polluted major city for a second straight day, according to …",
       "url": "http://www.africanews.com/2026/12/24/cairo-tops-global-pollution-ranking-as-thick-haze-blankets-capital/",
       "time": "2026-12-25T02:15:37+09:00",
-      "timeAgo": "11h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Egypt",
       "keywords": [
@@ -243,7 +467,7 @@
       "desc": "What can Africa learn from Latin America in its quest for economic resilience and in the Sahel, Mauritania is fighting desertification and rebuilding livelihood…",
       "url": "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/",
       "time": "2026-12-25T02:12:17+09:00",
-      "timeAgo": "11h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -259,7 +483,7 @@
       "desc": "Guinea-Bissau's foreign minister said on Wednesday she was resigning from the government, which was established by the junta currently governing the West Africa…",
       "url": "http://www.africanews.com/2026/12/24/guinea-bissaus-foreign-minister-announces-resignation/",
       "time": "2026-12-24T23:58:37+09:00",
-      "timeAgo": "13h ago",
+      "timeAgo": "1d ago",
       "topic": "Politics",
       "country": "Regional",
       "keywords": [
@@ -275,7 +499,7 @@
       "desc": "Pix of the Day: 24 December, 2026 - ‘Detty December’ in Nigerian",
       "url": "http://www.africanews.com/2026/12/24/pix-of-the-day-24-december-2026-detty-december-in-nigeria/",
       "time": "2026-12-24T23:55:23+09:00",
-      "timeAgo": "13h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Nigeria",
       "keywords": [
@@ -291,7 +515,7 @@
       "desc": "The initiative is being tested to cut down on petty crime that often increases during the Christmas period.",
       "url": "https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-24T23:44:39+09:00",
-      "timeAgo": "13h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Ghana",
       "keywords": [
@@ -307,7 +531,7 @@
       "desc": "Ethiopia says it wants more than $22 billion in compensation from Egypt for what it calls malicious obstruction of water projects on River Nile",
       "url": "http://www.africanews.com/2026/12/24/ethiopia-wants-egypt-to-pay-billions-for-blocked-river-nile-projects/",
       "time": "2026-12-24T23:40:15+09:00",
-      "timeAgo": "13h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Egypt",
       "keywords": [
@@ -323,7 +547,7 @@
       "desc": "Lapid speaks with counterparts from Albania, Ethiopia, Montenegro, Rwanda&nbsp;&nbsp;The Times of Israel",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm9GT0VSeUlsTTEyaFlhM2dDNTQ4X193LTFjZTJsVXl3YmkzbzdPZ1pGY244TUpESDM2MklSMnhxeVJ2UGRZU2xZcFdpOWJvTDN5VHZESVBZbDJRdHp6TTcwX2tLeHNOSE44YmYzaFlLNHZzZUVwbm4zOTdzbGpmQ2VkX1lidDRITUMxTUh2VEFXRFBXaTlPYW9pVFplQmRJM1BLVlVzM3JXWWphTlhxRHJNekFjNWM?oc=5",
       "time": "2026-12-24T23:14:56+09:00",
-      "timeAgo": "14h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Ethiopia",
       "keywords": [
@@ -339,7 +563,7 @@
       "desc": "A US federal judge has temporarily blocked a plan by the Trump administration to deport thousands of Somali refugees.",
       "url": "http://www.africanews.com/2026/12/24/us-judge-blocks-trump-plan-to-deport-somali-refugees/",
       "time": "2026-12-24T22:55:27+09:00",
-      "timeAgo": "14h ago",
+      "timeAgo": "1d ago",
       "topic": "Humanitarian",
       "country": "Regional",
       "keywords": [
@@ -351,27 +575,11 @@
       "badge": "b-an"
     },
     {
-      "title": "Rwanda receives €24.5 million Dutch grant for fresh produce wholesale market - FloralDaily",
-      "desc": "Rwanda receives €24.5 million Dutch grant for fresh produce wholesale market&nbsp;&nbsp;FloralDaily",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVZ4bS1sRTNac0xfUDQ4VnVSc1JuMHk0anp4MFc5SVVZZzVwYXlOZmJrUlZaN1B5TDdyRDVsTHZDMDk1TVpKV1U0V09RbjIza05DY0lxbkNkYmN3Q3d6bmxVQ1VDMlJWMEhsV1EzRkxLbnVSSXE3cjl1UGJ6X3R4bHNWVS1BQ09OcGc1bzZtWkNybWV2aV93REpfN1dmWkh0T0VKOUgwS3hpZ2ZRUHdDU1ZPZjRSTnVzcWRkWUpLMk8?oc=5",
-      "time": "2026-12-24T22:03:15+09:00",
-      "timeAgo": "15h ago",
-      "topic": "Economy",
-      "country": "Rwanda",
-      "keywords": [
-        "rwanda",
-        "receives",
-        "million"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
       "title": "Sonko dismisses anti-corruption investigation as 'diversionary tactic'",
       "desc": "Senegalese opposition leader Ousmane Sonko took to social media on Thursday to address news of an investigation into attempts to bribe him during his tenure as …",
       "url": "http://www.africanews.com/2026/12/24/sonko-dismisses-anti-corruption-investigation-as-diversionary-tactic/",
       "time": "2026-12-24T21:59:11+09:00",
-      "timeAgo": "15h ago",
+      "timeAgo": "1d ago",
       "topic": "Politics",
       "country": "Senegal",
       "keywords": [
@@ -387,7 +595,7 @@
       "desc": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
       "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-24T21:35:23+09:00",
-      "timeAgo": "15h ago",
+      "timeAgo": "1d ago",
       "topic": "Politics",
       "country": "South Africa",
       "keywords": [
@@ -403,7 +611,7 @@
       "desc": "An appeals court has upheld a ruling voiding the presidential candidacy of opposition figure Atiku Abubakar with just weeks to go before the 16 January election…",
       "url": "http://www.africanews.com/2026/12/24/leadership-crisis-in-top-nigerian-opposition-party-deepens-ahead-of-january-polls/",
       "time": "2026-12-24T20:27:17+09:00",
-      "timeAgo": "17h ago",
+      "timeAgo": "1d ago",
       "topic": "Politics",
       "country": "Nigeria",
       "keywords": [
@@ -419,7 +627,7 @@
       "desc": "[This Day] Learn Africa Plc has unveiled its newly renovated corporate office in Lagos, designed to foster productivity, encourage collaboration, stimulate inno…",
       "url": "https://allafrica.com/stories/202612240368.html",
       "time": "2026-12-24T20:15:38+09:00",
-      "timeAgo": "17h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Nigeria",
       "keywords": [
@@ -435,7 +643,7 @@
       "desc": "Hundreds of homes have been destroyed by a fire at the Joe Slovo informal settlement in Cape Town on Wednesday 23 December 2026. Families have been left homeles…",
       "url": "http://www.africanews.com/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas/",
       "time": "2026-12-24T19:30:38+09:00",
-      "timeAgo": "18h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "South Africa",
       "keywords": [
@@ -451,7 +659,7 @@
       "desc": "Capt (Rtd) Alex Bahati wari uhagarariye u Rwanda muri EALA yitabye Imana&nbsp;&nbsp;IGIHE",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObjNjSnA2ZjZjdVlUQks1WWFCY2l2VXU2MGl1Tm4xZDNtYUtGbzJvaXJEbWNaXzBtLXIwMzVzbEdDVlN6d2d6cUZJdjRhWDFLX2hEdWVpeDFDMmdFQ3UtRTVGZ1JWWnVaS2NVS0c5Q1lFdzB2VGtKWDlROVRxVUNCLTFubEZrOV9JTEx5a1llYlNLRGY2YU9zOXFCVWgwaVRiM1c0Nkg3OA?oc=5",
       "time": "2026-12-24T19:21:43+09:00",
-      "timeAgo": "18h ago",
+      "timeAgo": "1d ago",
       "topic": "Conflict",
       "country": "Rwanda",
       "keywords": [
@@ -463,59 +671,11 @@
       "badge": "b-rw"
     },
     {
-      "title": "U Rwanda rwasangije Guinée ubunararibonye mu gukorana na Diaspora - IGIHE",
-      "desc": "U Rwanda rwasangije Guinée ubunararibonye mu gukorana na Diaspora&nbsp;&nbsp;IGIHE",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMG51MkYtLXRIc2RWalV1dTlJLUppZVg2bEQ2ZnlYeFlMd2V2dFQxUXBoc0ZMVTIzVENDVGRSV3NlMjJvdk9NSVhHdEtFZWVWVXdxZGtYdnk2UlVCSXc3QnFLRWRZekxDaXg1OVZrSXpTTnhEcjhfeHFWSlJweE5SVDRUSTd5WTViQmcyZlB6Tk1xXzNDWW9ZaEVvb0dyTnR0?oc=5",
-      "time": "2026-12-24T19:01:53+09:00",
-      "timeAgo": "18h ago",
-      "topic": "Society",
-      "country": "Rwanda",
-      "keywords": [
-        "rwanda",
-        "rwasangije",
-        "guin"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
-      "title": "IRMCT yahagaritse burundu imfashanyo yagenerwa Abanyarwanda bane baba muri Niger - BBC",
-      "desc": "IRMCT yahagaritse burundu imfashanyo yagenerwa Abanyarwanda bane baba muri Niger&nbsp;&nbsp;BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85em45YWRyb2diS2VsSGdvd2Nlb0ZjZF9iSml6QmJlRVRIYjJ6MXNOVFhDTGF2aHRGMTBVYWZJN3JVRHl1aUtKOVZFZk8tNDByOFpYTmY2cU9nQzhZNGfSAWNBVV95cUxNR1Z6TFVpUW45dERLVnlkbzhSNERBcXBoTDFrMGRwTzBSRUo0ZmY5dGhCUmU3WS1uUmtGeDNFNW9vTTE4ZmV3XzAxVzFoTUdEMnZ5N0VyOWx0Q0I3Y0pIYTV6Q1E?oc=5",
-      "time": "2026-12-24T18:35:13+09:00",
-      "timeAgo": "18h ago",
-      "topic": "Society",
-      "country": "Rwanda",
-      "keywords": [
-        "irmct",
-        "yahagaritse",
-        "burundu"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
-      "title": "Rwanda Receives Another 175 Asylum Seekers Evacuated From Libya - Modern Ghana",
-      "desc": "Rwanda Receives Another 175 Asylum Seekers Evacuated From Libya&nbsp;&nbsp;Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUtFcVFqLVZBM0hQUWNmdjhoZU04YlFsYUhleXA3bFNtUEJVRV8yV1NjZ3dydDdGSzdXTjl2VWM1UFpxVTdZNFllSUlwVW9OdUpUU05UMTk4dWF2eHJER1NUT3pSYzgyMDA0dEpFelhLZTlOdFBPbmJQd0daYmJ5bk9iWnUtZVRiSkJicjdibWkyNGtfTmQta1NlWWXSAZsBQVVfeXFMTWw0TE1yQy1qNHN5bzhja2gzMF9ST0ZQVmxEQ1N0NGNFQUZ2OEZqTVVCQzlhU0hGMnBNa3BZTkdLa0MydU9RMlVzWGRtMW1kcVpLUEFMZFFRT2NVY3g2ZWNVS3JsOEtSbllSbEc3R1pqcHNFOTVRdG5iWWVlaVgzeFkxaFVmMGh4dkJjU1JVY1RacjhxRHJvc1ZkLXM?oc=5",
-      "time": "2026-12-24T18:02:00+09:00",
-      "timeAgo": "19h ago",
-      "topic": "Society",
-      "country": "Ghana",
-      "keywords": [
-        "rwanda",
-        "receives",
-        "another"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
       "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
       "desc": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
       "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-24T17:40:13+09:00",
-      "timeAgo": "19h ago",
+      "timeAgo": "1d ago",
       "topic": "Sport",
       "country": "Somalia",
       "keywords": [
@@ -531,7 +691,7 @@
       "desc": "Children in war-hit Goma enjoyed a rare moment of festive cheer as Santa Claus arrived with sweets, games and Christmas entertainment. The initiative offered fa…",
       "url": "http://www.africanews.com/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma/",
       "time": "2026-12-24T17:39:47+09:00",
-      "timeAgo": "19h ago",
+      "timeAgo": "1d ago",
       "topic": "Conflict",
       "country": "DRC",
       "keywords": [
@@ -547,7 +707,7 @@
       "desc": "[New Dawn] - Nine journalists abducted or forcibly disappeared; state actors responsible for 69% of violations",
       "url": "https://allafrica.com/stories/202612240172.html",
       "time": "2026-12-24T17:20:35+09:00",
-      "timeAgo": "20h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -563,7 +723,7 @@
       "desc": "Lesson Learnt? Some Preliminary Thoughts on the Legality of the Proposed Rwanda ‘Return’ Partnership&nbsp;&nbsp;EJIL: Talk!",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX2JodFJsQ1JZQjhzV0tFLThCWW5fQjIwNlY1UzZURUdaa21yZE9sREhwcEN0RFdyR2pwRnJHbEFBclItQk16YTJMNUJudnFWX0ExTlhkZkduMm5ZWnVBRE9udTFJRElqd3JTMlEzeWw3czlQN2lta2xiRVRvME9TeGtyU0d3dnRjdGdkWTdlM1UxSlBZZHI3YnNQdTJVcHM0NVNHZDRfNENRV2plTGlWNndYQ090VkNqM3dyX2x1dnc?oc=5",
       "time": "2026-12-24T17:09:54+09:00",
-      "timeAgo": "20h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Rwanda",
       "keywords": [
@@ -575,27 +735,11 @@
       "badge": "b-rw"
     },
     {
-      "title": "Alliance of Sahel States condemn EU's diplomatic and security moves",
-      "desc": "Leaders of Mali, Burkina Faso, and Niger accused the Europeans of seeking to contain the Alliance as Brussels prepares initiatives in Chad and Mauritania.",
-      "url": "http://www.africanews.com/2026/12/24/alliance-of-sahel-states-condemn-eus-diplomatic-and-security-moves/",
-      "time": "2026-12-24T17:06:20+09:00",
-      "timeAgo": "20h ago",
-      "topic": "Politics",
-      "country": "Mali",
-      "keywords": [
-        "alliance",
-        "sahel",
-        "states"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
       "title": "Africa: All of Africa Today - December 24, 2026",
       "desc": "[allAfrica]",
       "url": "https://allafrica.com/stories/202612240134.html",
       "time": "2026-12-24T16:01:18+09:00",
-      "timeAgo": "21h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -610,7 +754,7 @@
       "desc": "[Premium Times] The warning comes as the World Meteorological Organisation (WMO) describes the ongoing El Ni&#xF1;o as the strongest since modern records began …",
       "url": "https://allafrica.com/stories/202612240115.html",
       "time": "2026-12-24T15:50:24+09:00",
-      "timeAgo": "21h ago",
+      "timeAgo": "1d ago",
       "topic": "Conflict",
       "country": "Regional",
       "keywords": [
@@ -622,27 +766,11 @@
       "badge": "b-aa"
     },
     {
-      "title": "Nine bodies found in latest suspected mass shooting in South Africa",
-      "desc": "The victims, discovered in the open veld near the town of Randfontein, are believed to be those of illegal miners.",
-      "url": "http://www.africanews.com/2026/12/24/nine-bodies-found-in-latest-suspected-mass-shooting-in-south-africa/",
-      "time": "2026-12-24T15:14:25+09:00",
-      "timeAgo": "22h ago",
-      "topic": "Society",
-      "country": "South Africa",
-      "keywords": [
-        "nine",
-        "bodies",
-        "found"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
       "title": "U Rwanda na Amerika: Umubano wuzuye urujijo? - IGIHE",
       "desc": "U Rwanda na Amerika: Umubano wuzuye urujijo?&nbsp;&nbsp;IGIHE",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmJNclVSNnFfb2Vsc3hyUVZhRURBZlhpWlhhdWlYNlMyWHE3NU1sRGVNMnRPSDdPT2x0cUpDNWprRUptNDFmRDVxbmlRRUxHZkEyVkpTcEg4dDZPS1RPazZGMHFFMFZrb3pwX1Bha2hmczdoSTBVeFhaNktGaTNJUGhNbw?oc=5",
       "time": "2026-12-24T15:01:36+09:00",
-      "timeAgo": "22h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Rwanda",
       "keywords": [
@@ -658,7 +786,7 @@
       "desc": "[Afrobarometer] Trends in perceived survey sponsorship",
       "url": "https://allafrica.com/stories/202612240018.html",
       "time": "2026-12-24T13:56:24+09:00",
-      "timeAgo": "23h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -672,7 +800,7 @@
       "desc": "[UN News] As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more effi…",
       "url": "https://allafrica.com/stories/202612240016.html",
       "time": "2026-12-24T13:54:19+09:00",
-      "timeAgo": "23h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -688,7 +816,7 @@
       "desc": "[African Arguments] Wasel introduced me to Moawia Django at a locality sit-in in 2020. He lived in Oshara, close enough that I came to know him by where he turn…",
       "url": "https://allafrica.com/stories/202612240012.html",
       "time": "2026-12-24T13:52:09+09:00",
-      "timeAgo": "23h ago",
+      "timeAgo": "1d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -704,7 +832,7 @@
       "desc": "[African Arguments] On October 27, Canada and the United Arab Emirates signed a Comprehensive Economic Partnership Agreement and a Memorandum of Understanding o…",
       "url": "https://allafrica.com/stories/202612240011.html",
       "time": "2026-12-24T13:52:08+09:00",
-      "timeAgo": "23h ago",
+      "timeAgo": "1d ago",
       "topic": "Conflict",
       "country": "Sudan",
       "keywords": [
@@ -720,7 +848,7 @@
       "desc": "[UN News] \"Peace is not a seasonal gesture,\" Secretary-General Ant&#xF3;nio Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an …",
       "url": "https://allafrica.com/stories/202612240009.html",
       "time": "2026-12-24T13:45:53+09:00",
-      "timeAgo": "23h ago",
+      "timeAgo": "1d ago",
       "topic": "Conflict",
       "country": "Regional",
       "keywords": [
@@ -736,7 +864,7 @@
       "desc": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge…",
       "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
       "time": "2026-12-24T09:05:57+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Humanitarian",
       "country": "Regional",
       "keywords": [
@@ -748,91 +876,11 @@
       "badge": "b-nyt"
     },
     {
-      "title": "Baboon influx fuels human-wildlife conflict in southern Ethiopian city",
-      "desc": "Tensions are running high among residents in the southern Ethiopian city of Arba Minch because of the regular influx of baboons from the neighbouring Nech Sar N…",
-      "url": "http://www.africanews.com/2026/12/23/baboon-influx-fuels-human-wildlife-conflict-in-southern-ethiopian-city/",
-      "time": "2026-12-24T06:12:37+09:00",
-      "timeAgo": "1d ago",
-      "topic": "Environment",
-      "country": "Ethiopia",
-      "keywords": [
-        "baboon",
-        "influx",
-        "fuels"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "Buri munota ubukerarugendo bwinjiriza u Rwanda arenga $1.300 - IGIHE",
-      "desc": "Buri munota ubukerarugendo bwinjiriza u Rwanda arenga $1.300&nbsp;&nbsp;IGIHE",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWphVjlaVWJCUHQ4R0RzSjdpbEpWallsbFhPVUdOUmIxdVNZS2d0bWw1ZHBqcG5nOHJ2Tm82YUdOS0g5UVRIY2xmNHBOTlNUVEpNZVpmNVJNcTNEWDltSFVsbzU5aEZUdlJRaUtERTFTX1BZd2NlWWR3QUVFd2pFUVFnX3U2alRteGV3cnBUQ2ppTk5RdHN2ODBZcS0xWmJCU0E?oc=5",
-      "time": "2026-12-24T05:35:56+09:00",
-      "timeAgo": "1d ago",
-      "topic": "Society",
-      "country": "Rwanda",
-      "keywords": [
-        "buri",
-        "munota",
-        "ubukerarugendo"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
-      "title": "Nigeria court upholds bar on opposition presidential hopeful Atiku Abubakar",
-      "desc": "A Nigerian appeals court on Wednesday upheld a lower court ruling barring opposition figure Atiku Abubakar from running in next month's presidential election.",
-      "url": "http://www.africanews.com/2026/12/23/nigeria-court-upholds-bar-on-opposition-presidential-hopeful-atiku-abubakar/",
-      "time": "2026-12-24T05:08:43+09:00",
-      "timeAgo": "1d ago",
-      "topic": "Politics",
-      "country": "Nigeria",
-      "keywords": [
-        "nigeria",
-        "court",
-        "upholds"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "Egypt's poverty rate rises to 36.6%, driven by high inflation: survey",
-      "desc": "Egypt's poverty rate rose to 36.6% in 2023/2024 from 33.5% in 2021/22, according to figures released by the state statistics agency on Monday and reported by Re…",
-      "url": "http://www.africanews.com/2026/12/23/egypts-poverty-rate-rises-to-366-driven-by-high-inflation-survey/",
-      "time": "2026-12-24T03:09:25+09:00",
-      "timeAgo": "1d ago",
-      "topic": "Society",
-      "country": "Egypt",
-      "keywords": [
-        "egypt",
-        "poverty",
-        "rate"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
-      "title": "Ugandan ruling party leadership endorses Museveni's son for 2031 election",
-      "desc": "The leadership of Uganda's ruling party has endorsed Muhoozi Kainerugaba, the son of President Yoweri Museveni, for the 2031 presidential election, Reuters repo…",
-      "url": "http://www.africanews.com/2026/12/23/ugandan-ruling-party-leadership-endorses-musevenis-son-for-2031-election/",
-      "time": "2026-12-24T02:22:09+09:00",
-      "timeAgo": "1d ago",
-      "topic": "Politics",
-      "country": "Uganda",
-      "keywords": [
-        "ugandan",
-        "ruling",
-        "party"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
       "title": "Africa: IPC South Sudan Food Insecurity and Malnutrition Analysis",
       "desc": "[WHO] The Integrated Food Security Phase Classification (IPC), of which WHO is a member, released its latest acute food insecurity and malnutrition analysis for…",
       "url": "https://allafrica.com/stories/202612230600.html",
       "time": "2026-12-24T02:06:08+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Humanitarian",
       "country": "Sudan",
       "keywords": [
@@ -844,27 +892,11 @@
       "badge": "b-aa"
     },
     {
-      "title": "Kenya declared Ebola-free after 42 days with no new infections",
-      "desc": "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections following the discharge of its last patient",
-      "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
-      "time": "2026-12-24T01:48:59+09:00",
-      "timeAgo": "1d ago",
-      "topic": "Politics",
-      "country": "Kenya",
-      "keywords": [
-        "kenya",
-        "declared",
-        "ebola"
-      ],
-      "src": "Africanews",
-      "badge": "b-an"
-    },
-    {
       "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
       "desc": "Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists.",
       "url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-24T01:21:39+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Politics",
       "country": "Nigeria",
       "keywords": [
@@ -880,7 +912,7 @@
       "desc": "[Ghanaian Times] FOR generations, Africa's economic story has been told through natural resources: gold, cocoa, oil, diamonds and copper. As the global economy …",
       "url": "https://allafrica.com/stories/202612230325.html",
       "time": "2026-12-23T20:18:10+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Economy",
       "country": "Ghana",
       "keywords": [
@@ -892,27 +924,11 @@
       "badge": "b-aa"
     },
     {
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "desc": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "time": "2026-12-23T20:09:01+09:00",
-      "timeAgo": "1d ago",
-      "topic": "Society",
-      "country": "Kenya",
-      "keywords": [
-        "kenya",
-        "declares",
-        "itself"
-      ],
-      "src": "BBC",
-      "badge": "b-bbc"
-    },
-    {
       "title": "Africa: Uganda's Denise Ayebare Elected Commonwealth Youth Council Regional Representative for Africa",
       "desc": "[Nile Post] A Ugandan youth leader has been elected Regional Representative for Africa on the Commonwealth Youth Council, securing a decisive victory in an elec…",
       "url": "https://allafrica.com/stories/202612230251.html",
       "time": "2026-12-23T19:21:30+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Politics",
       "country": "Uganda",
       "keywords": [
@@ -928,7 +944,7 @@
       "desc": "Climbing Africa’s highest peak has become a popular intergenerational challenge, pushing participants to their physical limits even as it strengthens familial b…",
       "url": "https://www.nytimes.com/2026/12/23/travel/mount-kilamanjaro-climb-father-son-family.html",
       "time": "2026-12-23T19:00:57+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -944,7 +960,7 @@
       "desc": "Human rights left at the border: Europe’s Rwanda plan | D+C - Development + Cooperation&nbsp;&nbsp;dandc.eu",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKd2Z1XzFIV0xsUHY3cHBDOEQwV3Y2QVYyS2xjdGlKa2x2ZjROdHRSbnRZdmNST2ZqQU1BcVpDc3hZWHc5RlkwdE9kYWREc3FnVmVvbXhmSTZGZFNOTWF0RzhFNkR3VXBHb0o5QlhIMHNzNDF0ZEE?oc=5",
       "time": "2026-12-23T16:30:00+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Society",
       "country": "Rwanda",
       "keywords": [
@@ -960,7 +976,7 @@
       "desc": "[allAfrica]",
       "url": "https://allafrica.com/stories/202612230110.html",
       "time": "2026-12-23T15:51:48+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -971,27 +987,11 @@
       "badge": "b-aa"
     },
     {
-      "title": "Lucas Chevalier discovers Rwanda on an unforgettable adventure - Yahoo Sports",
-      "desc": "Lucas Chevalier discovers Rwanda on an unforgettable adventure&nbsp;&nbsp;Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFJaOGd1NmIxbW5SWGVUWjRuaktIb2JNd08wX25ITGxpZW95QXpuOVhpeHBTemtodjJmbFZPWWtmWGoydWVJcWJVNm9XVjZZR2lRV3l4QnBoSkREYmFxR2E2TzFMU08wS3JFSmY1eUlJZ044aW1EaFlWU2JCNEFYQmQtVTQ5RWtnQXdwR3ZISndlVVNRWHM4dkRpdTZVMzd0N3Jv?oc=5",
-      "time": "2026-12-23T15:45:00+09:00",
-      "timeAgo": "1d ago",
-      "topic": "Sport",
-      "country": "Rwanda",
-      "keywords": [
-        "lucas",
-        "chevalier",
-        "discovers"
-      ],
-      "src": "Rwanda",
-      "badge": "b-rw"
-    },
-    {
       "title": "Africa: IFP President Hlabisa Calls for a Season of Peace, Compassion and Responsibility As South Africa Celebrates Christmas",
       "desc": "[IFP] The President of the Inkatha Freedom Party (IFP), Hon. Velenkosini Hlabisa, together with the Party's leadership, extends warm Christmas greetings and bes…",
       "url": "https://allafrica.com/stories/202612230044.html",
       "time": "2026-12-23T14:00:01+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Politics",
       "country": "South Africa",
       "keywords": [
@@ -1007,7 +1007,7 @@
       "desc": "[IPS] Victoria, Seychelles -- This has not been an easy year for anyone who cares about the planet. Climate negotiations closed with more frustration than resol…",
       "url": "https://allafrica.com/stories/202612230008.html",
       "time": "2026-12-23T13:37:51+09:00",
-      "timeAgo": "1d ago",
+      "timeAgo": "2d ago",
       "topic": "Environment",
       "country": "Regional",
       "keywords": [
@@ -1023,7 +1023,7 @@
       "desc": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
       "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-23T09:23:56+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Society",
       "country": "Somalia",
       "keywords": [
@@ -1039,7 +1039,7 @@
       "desc": "Financing Nature-Based Solutions for Climate Resilience in Kigali, Rwanda&nbsp;&nbsp;International Institute for Sustainable Development",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZUNVa0tpWnlvTk82X3VhcFRmWVFYMlFuNGlSWEhsUTI3TVBNWGFsZVBkRTRPRExOWVNYblZNM2hoV0Y0czNzODdXQ0t6b3ZhSU8xMUhIb29xUGZuQ3p6ZXNHUm5fUjJmeDZyanpwcDE4S2J1VE1GYjhhWG1lcXlTN05kZDM2eWF4aXhVczNmczJRc29aTm5Qdk5ocXZtaU9D?oc=5",
       "time": "2026-12-23T03:02:14+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Environment",
       "country": "Rwanda",
       "keywords": [
@@ -1055,7 +1055,7 @@
       "desc": "[This Day] Abuja -- The African Export-Import Bank (Afreximbank) has unveiled a $10 billion fuel financing intervention designed to reduce African countries' fo…",
       "url": "https://allafrica.com/stories/202612220445.html",
       "time": "2026-12-23T00:22:23+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Economy",
       "country": "Nigeria",
       "keywords": [
@@ -1071,7 +1071,7 @@
       "desc": "[UN News] As 2026 comes to an end, the super El Ni&#xF1;o phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (…",
       "url": "https://allafrica.com/stories/202612220296.html",
       "time": "2026-12-22T21:06:40+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -1087,7 +1087,7 @@
       "desc": "[Addis Standard] Addis Abeba -- Rwanda has received 175 asylum seekers evacuated from Libya, including 11 Ethiopians, as part of a multi-year humanitarian initi…",
       "url": "https://allafrica.com/stories/202612220222.html",
       "time": "2026-12-22T19:21:43+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Humanitarian",
       "country": "Ethiopia",
       "keywords": [
@@ -1103,7 +1103,7 @@
       "desc": "[CAF] African football's next generation provided plenty of cause for optimism in 2026 as the Conf&#xE9;d&#xE9;ration Africaine de Football (CAF) continued to s…",
       "url": "https://allafrica.com/stories/202612220220.html",
       "time": "2026-12-22T19:19:14+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Sport",
       "country": "Regional",
       "keywords": [
@@ -1119,7 +1119,7 @@
       "desc": "Save our hospital from Lewis Hamilton-backed F1 track, petition urges&nbsp;&nbsp;The Times",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFQybWNxSzh3cU5HLTg3bHVkc2JGYzFXa3NXME5WS3FHMGVKSnF2Rl80dVBZSG9kUlBvSHhEQ0o5NEtycVlIZ0VON0N5eTBvQmRNN2lUNFFGVjRiNy15UmJpbFRMdXVZTnZ3UTl6UlRPTERyWWVUSVZTbWN1b1BIMFNQTDZ4djZCUW1Bb0lNbHZQNTZJdTEzUGt3UmZ5cnQ0c2hBOTBGSU9nUQ?oc=5",
       "time": "2026-12-22T16:47:44+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -1135,7 +1135,7 @@
       "desc": "[allAfrica]",
       "url": "https://allafrica.com/stories/202612220127.html",
       "time": "2026-12-22T16:04:38+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -1150,7 +1150,7 @@
       "desc": "Kinshasa accuses Rwanda of using mercenaries as rebels approach key city&nbsp;&nbsp;Africanews",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFlNYXhFb09SbWZtV2d2bVZua3FuMFhxNHdoU2w4MmE4WVBxTkV5WmZpd1o4cF81MllRMG0zLXFsSUJWUjBGRERkaE9wYVpxT0o2ekJHU2xlMVBJbGRqUmVDQm4wQkJFUld4cURkLS1PZjg4SnB0eG0tVGJLbHNkZVdvZkFlQzdLaGc1ZXByZXdJQUpSbUFTV3VwTGtoOXpsaEdiQ0xLOTF6RnYtVG84MtIBtgFBVV95cUxNM1NsbzBXaXJtRS1GbTduS241LVRRWUxvSVZSMS0zNF9mNEVqX2RiWnZjajRhYm95Ri1xLUxncFhfc2FJUnczNkFFc004OURobkppOUtwb0k5Ym9KY011M0o0OXRFRWI1ZGIxRnBNSkNiOEJSUnRtbVN2VlZfbTdxQnBfdlBZbUpxX09BQW5iWDNYTmJWUXEzZGJQeC1IX1E5SDVXQ2YwVmJXQTJiM1Jib0NrTjRxUQ?oc=5",
       "time": "2026-12-22T15:22:17+09:00",
-      "timeAgo": "2d ago",
+      "timeAgo": "3d ago",
       "topic": "Conflict",
       "country": "DRC",
       "keywords": [
@@ -1166,7 +1166,7 @@
       "desc": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
       "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-22T09:34:03+09:00",
-      "timeAgo": "3d ago",
+      "timeAgo": "4d ago",
       "topic": "Society",
       "country": "Regional",
       "keywords": [
@@ -1182,7 +1182,7 @@
       "desc": "Rwanda-backed rebels renew push towards strategic city in eastern Congo&nbsp;&nbsp;Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUmE2a1U2eC11ZFgtX1FtRXo3V3dpX2tTRjZIOGhZNjRFQ0RHd3B0Zm95UEp1Wm00REc2Nzg3UzMtOGRZQ1diVndUdWtQVmQ4RUNTTnE5SVRVX21GcjRfYnlVbm92NEZoY3plWXpOOVZic3BPd1BlS3BfSTlEUHI5UzY5UG1XRUJRYlNHVlgxNDhGNjJTLXVMUldVWEE3NXZkVURFUzhlakVIam1oNkdQSmJBeEozTDBu?oc=5",
       "time": "2026-12-21T21:18:42+09:00",
-      "timeAgo": "3d ago",
+      "timeAgo": "4d ago",
       "topic": "Conflict",
       "country": "DRC",
       "keywords": [
@@ -1198,7 +1198,7 @@
       "desc": "Rwanda prepares to welcome migrants deported from Europe: 'The idea is to show them that taking these dangerous routes is no longer worth it'&nbsp;&nbsp;Le Mond…",
       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNRC1EdWMxQ2VNM2ZXbjg5RjNUQ1R1aWZrb25IVUFyZzhDcExvT3NkOU0xanNBMjhsMWpweVhMU1NMeUhsLXlhSlVZWU95cDkwWW1teGJGSGVxaktXbHlyUTZPaGUyRWg4SmFKMVNaU21XRUJPaEhPSjNabklvR3JQdHBGVEFvdkUzTDFLaTczc3ltOVMzQlo5bnM4RnJZSUhLWUVvbW1oM25HdkFuRWh6RTJ5LU0wVGw1cWJ3Vmp0aDg2Z2VHcHV4VlFqVThpd1VSeVZaci1OcWFzdVh3dlZDZHJqLVV4WjZnYlN2NXVsa2I2SndiMGNOV1MxeFRxbVZQa29pQ0NsNExXNnpYblFUVDhRYm1qUHdnT050clRMdm4wZlIwNmRtbEVXUS1hZ3lo?oc=5",
       "time": "2026-12-21T08:54:58+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Society",
       "country": "Rwanda",
       "keywords": [
@@ -1214,7 +1214,7 @@
       "desc": "In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”",
       "url": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
       "time": "2026-12-21T04:00:26+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Politics",
       "country": "South Africa",
       "keywords": [
@@ -1226,11 +1226,27 @@
       "badge": "b-nyt"
     },
     {
+      "title": "Italy to deport migrants to UK-funded Rwanda return hubs - The Telegraph",
+      "desc": "Italy to deport migrants to UK-funded Rwanda return hubs&nbsp;&nbsp;The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHA4cTdabk81aU9HaDE3c05VeGQ2Zzlkb1d6UUxEVGdzWk1DUDJ0aU41ckFWQ25lNEJsS2hoTmJldC03NlJvV2QxUkVHRUs1OFJhRUtoeS15ZnZkbktSdXJ4OC1jTlZzZ19NQW5mU2xhQTJ0TkI1S3pxWTVTY29LOHZUcVUzYXRqS2hPRGl2OXJKZC15VEhzcXFHQlpvZGNqOFVCdWRMT1VlMVE?oc=5",
+      "time": "2026-12-21T01:54:00+09:00",
+      "timeAgo": "5d ago",
+      "topic": "Economy",
+      "country": "Rwanda",
+      "keywords": [
+        "italy",
+        "deport",
+        "migrants"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
       "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
       "desc": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.",
       "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
       "time": "2026-12-21T00:26:39+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Society",
       "country": "DRC",
       "keywords": [
@@ -1246,7 +1262,7 @@
       "desc": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-20T23:42:37+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Society",
       "country": "South Africa",
       "keywords": [
@@ -1262,7 +1278,7 @@
       "desc": "A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigratio…",
       "url": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
       "time": "2026-12-20T14:01:07+09:00",
-      "timeAgo": "4d ago",
+      "timeAgo": "5d ago",
       "topic": "Society",
       "country": "South Africa",
       "keywords": [
@@ -1278,7 +1294,7 @@
       "desc": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
       "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-20T10:15:27+09:00",
-      "timeAgo": "5d ago",
+      "timeAgo": "6d ago",
       "topic": "Society",
       "country": "Kenya",
       "keywords": [
@@ -1294,7 +1310,7 @@
       "desc": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
       "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
       "time": "2026-12-19T09:28:59+09:00",
-      "timeAgo": "6d ago",
+      "timeAgo": "19 Dec",
       "topic": "Society",
       "country": "Kenya",
       "keywords": [
@@ -1370,6 +1386,22 @@
       "badge": "b-nyt"
     },
     {
+      "title": "Rwanda says it will be ready to receive first group of EU deportees by mid-2027 - Reuters",
+      "desc": "Rwanda says it will be ready to receive first group of EU deportees by mid-2027&nbsp;&nbsp;Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSjlvdXQ5YUFlbFVDRjBBbEJ3U21sLWVYbXNOOGh4SkhLZ0J1NEx2Nk81LXQwclFFblozU2p1dUNzM1Z3N0REYWVJeFpxMHMxSlp4S1NxRk4zR3V0UElVc0t5Z1NES3NJMXBscUl2TU9fME0zdFhnNFNSYWVwcTlHc29EXzExZnZXc2E5M2lqSEFNN2JLY3lEWHRlank4TVZBWkp2OUhyNHlZbjFxUlJTZzBQZkU3Vl9NSTNrUDIzRQ?oc=5",
+      "time": "2026-12-17T23:29:19+09:00",
+      "timeAgo": "17 Dec",
+      "topic": "Society",
+      "country": "Rwanda",
+      "keywords": [
+        "rwanda",
+        "ready",
+        "receive"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
+    },
+    {
       "title": "Young Africans hired to play video games for Chinese players",
       "desc": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
       "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
@@ -1416,6 +1448,22 @@
       ],
       "src": "NYT",
       "badge": "b-nyt"
+    },
+    {
+      "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister - BBC",
+      "desc": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister&nbsp;&nbsp;BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pckZubVVaWDd1dGJ6MlBleWhKMXNaWUlXbjVhSFdMdGV4UXZuZkhzR3pDN2ptVVlRTnA4cUN1czE1WHZrWnN0OGtnUzN2a3RNdzJOcHI4OUFNRUE?oc=5",
+      "time": "2026-12-16T16:38:40+09:00",
+      "timeAgo": "16 Dec",
+      "topic": "Politics",
+      "country": "DRC",
+      "keywords": [
+        "congo",
+        "conflict",
+        "paul"
+      ],
+      "src": "Rwanda",
+      "badge": "b-rw"
     },
     {
       "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
@@ -1493,38 +1541,6 @@
         "pictures",
         "lagos",
         "holds"
-      ],
-      "src": "BBC",
-      "badge": "b-bbc"
-    },
-    {
-      "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
-      "desc": "Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of C…",
-      "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
-      "time": "2026-12-12T07:04:54+09:00",
-      "timeAgo": "12 Dec",
-      "topic": "Economy",
-      "country": "Sudan",
-      "keywords": [
-        "archaeologists",
-        "uncover",
-        "rare"
-      ],
-      "src": "NYT",
-      "badge": "b-nyt"
-    },
-    {
-      "title": "Libya bids to host Afcon in 2031 or 2033",
-      "desc": "Libya submits a bid to host the Africa Cup of Nations (Afcon) in 2031 or 2033 despite the country being run by two rival governments.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck05322ln8jro?at_medium=RSS&at_campaign=rss",
-      "time": "2026-12-11T22:44:45+09:00",
-      "timeAgo": "11 Dec",
-      "topic": "Politics",
-      "country": "Regional",
-      "keywords": [
-        "libya",
-        "bids",
-        "host"
       ],
       "src": "BBC",
       "badge": "b-bbc"
